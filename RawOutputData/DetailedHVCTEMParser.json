@@ -1,0 +1,20 @@
+{
+    "created": 1730323176,
+    "model": "llama3.2-11b-vision",
+    "usage": {
+        "prompt_tokens": 29173,
+        "completion_tokens": 211,
+        "total_tokens": 29384
+    },
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Here is the extracted information in the requested JSON format:\n\n```\n{\n  \"target_compound\": [\"astaxanthin\"],\n  \"process_size\": [500, 400],\n  \"total_capex\": [2406260, 2433710],\n  \"dsp_unit_operations\": [\n    [\"spray_dryer\", \"centrifuge\"],\n    [\"solar_dryer\", \"centrifuge\"]\n  ],\n  \"cost_breakdown\": [\n    {\n      \"spray_dryer\": 500,\n      \"centrifuge\": 200\n    },\n    {\n      \"solar_dryer\": 400,\n      \"centrifuge\": 250\n    }\n  ]\n}\n```\n\nNote that the values for `total_capex` are in euros and represent the total capital expenditures for the bio-refinery in the base case scenario for Livadeia and Amsterdam, respectively. The values for `cost_breakdown` are also in euros and represent the costs associated with each unit operation in the process.",
+                "function_call": null
+            },
+            "finish_reason": "stop"
+        }
+    ]
+}

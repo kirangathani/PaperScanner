@@ -1,0 +1,6 @@
+{
+    "llm_name": "Llama",
+    "api_request_generator_name": "HighValueCompoundTEMParserDetailed",
+    "text_file": "output.txt",
+    "output_filename": "DetailedHVCTEMParser2.json" 
+}

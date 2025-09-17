@@ -1,0 +1,20 @@
+{
+    "created": 1730298284,
+    "model": "llama3.2-11b-vision",
+    "usage": {
+        "prompt_tokens": 28996,
+        "completion_tokens": 438,
+        "total_tokens": 29434
+    },
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Here are the key information extracted from the scientific paper on techno-economic assessment:\n\n**1. High-value compound name:**\nThe main compound being extracted is **Astaxanthin**, a carotenoid pigment with a wide range of applications in the food, feed, cosmetics, and pharmaceutical sector.\n\n**2. Unit operations:**\nThe downstream unit operations in the process are:\n\n* Harvesting: disk-stack centrifugation at 13,000 g and gravity sedimentation as a preliminary step\n* Extraction: bead milling, spray drying, and supercritical CO2 extraction\n* Recovery of astaxanthin: supercritical CO2 extraction at a temperature of 60 \u00b0C and a pressure of 30 MPa, using ethanol (9.4%) as a co-solvent\n\n**3. Process size:**\nThe scale of the process is not explicitly stated in the paper, but based on the calculations, the annual astaxanthin yield for Livadeia is 426 kg/year, and for Amsterdam is 143 kg/year. Assuming a 2 ha cultivation area, the process size can be estimated to be around 100-200 tons/year of biomass.\n\n**4. Cost breakdown:**\nThe costs for each unit operation are not explicitly stated in the paper, but based on the calculations, the total costs for the base case scenario are:\n\n* CAPEX (capital expenditures): \u20ac2,406,260/ha (Livadeia) and \u20ac2,433,710/ha (Amsterdam)\n* OPEX (operational expenditures): \u20ac494,250/year (Livadeia) and \u20ac696,240/year (Amsterdam)\n* Energy costs: \u20ac0.13/kWh (Livadeia) and \u20ac0.089/kWh (Amsterdam)\n* Water costs: \u20ac0.81/m3 (Livadeia) and \u20ac1.00/m3 (Amsterdam)\n* Labor costs: \u20ac318,000/year (Livadeia) and \u20ac592,500/year (Amsterdam)\n\nNote that these costs are only for the base case scenario and do not include the costs for the worst and best case scenarios.",
+                "function_call": null
+            },
+            "finish_reason": "stop"
+        }
+    ]
+}

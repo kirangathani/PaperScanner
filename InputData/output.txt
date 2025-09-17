@@ -1,0 +1,2405 @@
+Commercial astaxanthin production derived by green alga
+Haematococcus pluvialis: A microalgae process model and a
+techno-economic assessment all through production line
+G. Panis ⁎, J. Rosales Carreon
+Department of Innovation, Environmental and Energy Sciences, Copernicus Institute of Sustainable Development, Utrecht University, Heidelberglaan 2, 3584 CS Utrecht, The Netherlands
+a b s t r a c t
+a r t i c l e
+i n f o
+Article history:
+Received 20 February 2016
+Received in revised form 8 May 2016
+Accepted 4 June 2016
+Available online 21 June 2016
+The freshwater green microalgal strain Haematococcus pluvialis is the richest source for the production of
+astaxanthin. Astaxanthin is member of the xanthophyll family of carotenoids and constitutes the highest value
+product derived by microalgae. So far, algal astaxanthin amounts to b1% of the global market, since the synthetic
+alternative involves lower production costs. In this study, the technical and economic performance throughout
+large scale astaxanthin production, for two European cities (Livadeia, Greece and Amsterdam, the Netherlands),
+is investigated. The techno-economic assessment was facilitated by creating a theoretical process model, which
+simulated all phases of the production process. A hybrid system for photoautotrophic cultivation comprised by a
+photobioreactor (PBR) fence and a raceway pond complex was assumed for the ‘green’ and the ‘red stage’ respec-
+tively. The area covered by each cultivation system was assumed as 1 ha. The technical part included the mass-
+energy flows associated with the production process. The most important mass inflow refers to freshwater. More
+specifically, 63,526 m3/year and 23,793 m3/year are needed for the production of 426 kg/year and 143 kg/year
+astaxanthin in Livadeia and Amsterdam respectively. Regarding total energy needs, they were calculated at
+751.2 MWh/year and 396.5 MWh/year for the Greek and the Dutch city respectively. With respect to the econom-
+ic performance, a Profit and Loss (P&L) analysis was conducted applying three scenarios (worst-, base- and best
+case). Determining CAPEX and annual OPEX, the return of investment (ROI) for different market prices of
+astaxanthin was calculated. It was found that only in Livadeia high economic viability can be achieved for all mar-
+ket prices. The costs per kilogram of natural astaxanthin for Livadeia and Amsterdam were calculated at €1536/
+kgASTAX and €6403/kgASTAX respectively (best case scenario), rendering natural astaxanthin unable to compete
+with the synthetic alternative (€880/kgASTAX) yet, at least for feeding purposes.
+© 2016 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC-ND license
+(http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Keywords:
+Microalgae
+Astaxanthin
+Haematococcus pluvialis
+Techno-economic assessment
+Process model
+1. Introduction
+As global population and consequently energy demand increase
+over time the introduction and commercialization of renewable sources
+of energy becomes a critical issue. Microalgal biomass as feedstock for
+bio-energy production is an attractive alternative to bio-energy derived
+from terrestrial plant utilization [58]. Nonetheless, microalgae cultiva-
+tion solely for bio-energy generation purposes seems not yet to be eco-
+nomically feasible [8,17,49,80]. Therefore, other applications of
+microalgae have been investigated. Microalgae, cultivated under specif-
+ic stress conditions, can accumulate, along with the lipids and carbohy-
+drates, considerable amount of secondary metabolites, whose industrial
+exploitation strongly enhances a bio-based economy [57].
+Among these metabolites, the carotenoid pigment astaxanthin is
+considered to be one of the most valuable algal compounds with a
+wide range of applications in the food, feed, cosmetics and pharmaceu-
+tical sector [8,14,49,78]. Astaxanthin (C40H52O4, 3,3′-dihydroxy-β,β′-
+carotene-4,4′-dione) is a member of the xanthophyll family of caroten-
+oids and is ubiquitous in fresh/saltwater [57,111]. It is a substance best
+known for giving the pinkish-red hue to the flesh of salmonids (salmons
+and trouts), shrimps, lobsters and crayfishes, while it displays a central
+role for their immune-system and positively impacts their fertility [49].
+From the nutritional point of view, astaxanthin is considered as the
+most powerful antioxidant in the nature, serving the role of a highly ef-
+ficient scavenger of free radicals build up within the human body [49,
+67]. Astaxanthin is a substance that protects the skin against UV-in-
+duced photo-oxidation and it is used for anti-tumor therapies and pre-
+vention - treatment of neural damage interrelated with age-related
+macular degeneration, Alzheimer and Parkinson diseases [14,110]. Fur-
+thermore, it is considered as a natural superfood destined to enhance
+Algal Research 18 (2016) 175–190
+⁎ Corresponding author.
+E-mail address: panis.george@gmail.com (G. Panis).
+http://dx.doi.org/10.1016/j.algal.2016.06.007
+2211-9264/© 2016 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Contents lists available at ScienceDirect
+Algal Research
+journal homepage: www.elsevier.com/locate/algal
+
+athletic performance by increasing stamina and reducing the time of
+muscle recovery [13].
+Nowadays, the market value of astaxanthin varies usually from
+$2500–7000/kg, while its global market potential was estimated at
+280 metric tons and was valued at $447 million in 2014 [8,49,43,61,78].
+Of this market, more than 95% refers to synthetically derived astaxanthin,
+since it involves lower production costs (around $1000/kg) than the algal
+alternative, which accounts to b1% of the commercialized quantity [49,52,
+78]. Synthetic astaxanthin is produced from petrochemical sources, which
+raises the issues of food safety (potential toxicity in the final product), pol-
+lution, and sustainability [52,61]. In fact, to date, synthetic astaxanthin can
+only be used as an additive to fish feed for pigmentation purposes and has
+not been approved for direct human consumption in food or supplements
+[52]. Thus, as society, nowadays, stimulates a transition towards ‘green
+solutions’ and natural products, while global market is estimated to ex-
+ceed $1.5 billion by 2020, algae-derived astaxanthin seems to be gaining
+potential in the market [68,78].
+Hitherto, there is scarce scientific research on the performance and
+viability of large scale astaxanthin production lines exploiting
+microalgae [52,78]. Most publications focus on the different ways to op-
+timize technologies on laboratory-pilot scale without assessing com-
+mercialization, and/or if natural astaxanthin could compete with the
+synthetic alternative in the forthcoming years. This is the knowledge
+gap that this paper aims to fill. Furthermore, this study could also be
+of use for those who investigate commercialization of other microalgae
+products, such as biofuels.
+2. Methodology
+In this study a process model was created simulating large scale pro-
+duction of natural astaxanthin. The model calculates areal biomass-
+astaxanthin productivity and constituted the benchmark in order to de-
+termine the theoretical mass and energy flows all through the three
+phases (cultivation, harvesting, extraction) of the production process
+as well as to assess economic performance of such ventures.
+2.1. Process model
+2.1.1. Description
+Microalgae cultivation constitutes the most important phase within
+the process. A successful cultivation results in a ‘healthy’ highly concen-
+trated algal broth, which can further be processed for the recovery of the
+desired metabolites. Thus, the core of the process model refers to
+microalgae cultivation. In this paper, modeling cultivation phase is
+based mostly on previous attempts to simulate algae growth theoreti-
+cally [44,46,89,90]. There are different nutritional modes to cultivate
+microalgae. In this paper, natural photoautotrophic metabolism is in-
+vestigated. It involves the use of sunlight as energy source and inorganic
+Carbon as the Carbon source for the formation of biochemical energy
+through photosynthesis [41]. Before being captured by an algal cell to
+be metabolized, incident light is subjected to various inefficiencies and
+loss mechanisms. Further parameters that vigorously affect algal pro-
+ductivity refer to temperature and nutrients uptake (see Section 3.1).
+After cultivation phase, harvesting and extraction phases take place.
+The goal of these phases revolves around the dewatering of the ‘wet’
+biomass and the recovery of the pigment. There is an abundance of
+methods that can be employed during harvesting and extraction. A
+comparative research was conducted to result in the most appropriate
+combination of methods for the production of astaxanthin [75]. These
+methods were introduced into the process model in the form of recov-
+ery efficiencies (see Sections 3.2 and 3.3).
+2.1.2. Regional scenarios
+In photoautotrophic metabolism algae cells proliferation depends di-
+rectly on the levels of solar irradiance, and significantly high or low values
+may result in an adverse impact on algal biomass productivity and the
+desired metabolite accumulation. Therefore, regional scenarios are neces-
+sary. In this paper, two European cities, Livadeia, Greece (38°43′33″ N/22°
+86′67″ E) and Amsterdam, the Netherlands (52°36′67″ N, 4°90′00″ E), are
+chosen for investigation. The main reason of this choice was to delineate
+fluctuations regarding astaxanthin productivity in two locations from
+the same climatic zone (temperate zone) but with significantly different
+latitude. As main model input, detailed climate data (irradiance and tem-
+perature data) throughout a calendar year (2014) were used in order to
+determine biomass productivity in the two cities, from which astaxanthin
+is derived. For Livadeia, ETHER, a company focused on photovoltaic parks
+and the National Observatory of Athens (NOA) provided the appropriate
+climate data. For Amsterdam, the climate data were derived by the official
+website of Royal Netherlands Meteorological Institute (in Dutch
+Koninklijk Nederlands Meteorologisch Instituut-KNMI).
+2.2. Mass-energy flows
+In this theoretical study, the mass and energy flows all through pro-
+duction process were calculated, using the annual biomass-astaxanthin
+productivities as benchmarks. The mass flows refer to the in- and out-
+flows of the different substrates, while the energy flows refer to the di-
+rect energy consumption of equipment within the system boundaries
+(see Sections 4.2 and 4.3).
+2.3. Economic performance
+With regard to the economic evaluation, a Profit and Loss (P&L)
+analysis was conducted applying three scenarios (worst-, base- and
+best case). The costs throughout the production chain of astaxanthin re-
+ferred to the capital- (CAPEX) and operational expenditures (OPEX).
+CAPEX included equipment costs and fixed capital costs, while the pro-
+ject lifetime is assumed as 10 years. OPEX refers to all costs in order the
+production line to operate, and was derived from cost analysis based on
+the mass-energy flows associated with the different systems that build
+the bio-refinery along with labor, maintenance and insurance. The
+profits were determined by the market prices for astaxanthin and resid-
+ual biomass. The P&L analysis resulted in a financial statement that cal-
+culated the return of investment (ROI) for the selected locations. The
+costs per kg of astaxanthin were calculated as well.
+Fig. 1 summarizes the methodology that was followed, delineating
+all stages of the research and including the key parameters of the pro-
+cess model as well.
+3. Construction of the process model
+3.1. Cultivation phase
+3.1.1. Species and culture system
+There are several microalgae strains that are reported as potential
+feedstock to produce astaxanthin, such as Chlorella sp., Chlorococcum
+sp. and Scenedesmus sp. [22,56,79]. Nevertheless, the accumulation of
+astaxanthin inside Haematococcus pluvialis cells exceeds any other
+known microalgae species (up to 4% of dry biomass) and thus it is the
+most preferred one for large scale natural astaxanthin production [112].
+H. pluvialis is a freshwater strain of green microalgae with a very
+unique life, which is divided in two stages [10]: The first refers to a
+green, motile vegetative stage, in which the microalgal cells continuous-
+ly divide and proliferate, synthesizing chlorophyll. During this stage full
+nutrient medium and moderate light intensity, temperature and pH are
+required [3,10,24]. The second refers to a red, non-motile resting stage,
+in which cell division stops and chlorophyll levels do not fluctuate,
+resulting in a continuous increase of astaxanthin content and cellular
+dry weight. The inhibition of cell proliferation and, thus, the accumula-
+tion of astaxanthin are triggered, when microalgal cells experience nu-
+trient starvation. Further adverse environmental conditions involve
+high light intensity, high temperature and salt stress [9,39,57].
+176
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+Due to such discrepancies, it is reported that the two stages should
+be separated into different cultivation systems: First producing green
+biomass under optimal growth conditions (‘green stage’) and next ex-
+posing algal cells into the abovementioned stress environmental condi-
+tions to induce astaxanthin accumulation (‘red stage’) [3,10,72].
+Therefore, this paper investigated the performance of a hybrid culture
+system in continuous mode, which consists of a horizontal tubular
+photobioreactor fence and a complex of open raceway ponds. It was as-
+sumed that each system covered an area of 1 ha respectively. In terms of
+economic feasibility and high astaxanthin yields, this combination of
+systems is deemed to be the most suitable [8,52].
+A 15-stage horizontal tubular PBR fence was used for the ‘green
+stage’, since controllable environmental and nutritional conditions
+that can be achieved in the PBR, facilitate optimal growth [15,63]. The
+tubes were made of polycarbonate (ideal for locations with temperature
+variations), while their diameter was chosen at 0.05 m (average value of
+the proposed range of depth (b0.1 m)) [15,42]. Agitation, mixing of the
+substrates and prevention of biomass sedimentation in the tubes is
+succeeded by maintaining continuous turbulent flow. This can be ac-
+complished by using a mechanical pump or a gentler airlift system
+[11,12,88]. In this paper, an airlift system was assumed, since, besides
+agitation and mixing, the exchange of CO2 and O2 between the liquid
+medium and aeration gas can be achieved as well [1,15].
+The raceway pond complex was selected for the ‘red stage’, princi-
+pally in order to offset high construction and operation costs associated
+with cultivation in a PBR (3–10 times higher) [63]. A depth of 0.3 m was
+chosen as input for the model (average value of the proposed range of
+depth (0.1–0.5 m)), while submerged aerators were assumed to en-
+hance CO2 uptake [11,47].
+3.1.2. Parameters affecting microalgae growth
+Sunlight is the ultimate source of energy in photoautotrophic
+microalgae cultivation. Oxygenic photosynthesis in microalgae cultiva-
+tion can be expressed as a reaction driven by light energy (harvested
+by chlorophyll molecules), in which Carbon dioxide, water and nutri-
+ents are converted to algal biomass (mainly carbohydrates), Oxygen
+and Hydrogen cations [82]. Although the wavelength range of solar irra-
+diation is very broad, microalgae can utilize only a fraction of it, which is
+called Photosynthetically Active Radiation (PAR). PAR ranges between
+400 nm–750 nm, which is basically the spectral pattern of visible light
+and corresponds to approximately 40–45% of the total light spectrum
+[42,73,82]. According to the quantum theory, light energy is delivered
+in the form of separated packages called light quanta or photons, which
+are the tools to drive photosynthesis [108]. Light intensity can be
+expressed as the number of photons that strike a flat surface per unit
+of time (μmol m−2 s−1). This rhythm is called Photon Flux Density
+(PFD) [45]. Nevertheless, light intensity is usually measured in units of
+power per area (Wm−2 or Jm−2 s−1). As photosynthesis is a quantum
+process, a conversion factor between μmol m−2 s−1 and Wm−2 is need-
+ed. Integrating Einstein's law (E ¼ N  h c
+λ) it is found that for PAR, the
+values of the photon flux density conversion factor range from 4.5–
+5.14 μmol m−2 s−1 per Wm−2 [45,82]. From the total amount of light
+impinging upon the surface of water, one fraction is reflected as a func-
+tion of Frenzel's law [73]. The reflection losses values involve a fraction
+of around 10% and 12% for the raceway pond and the tubular PBR re-
+spectively [6,76]. The rest fraction of solar irradiation enters the water
+and it can be either absorbed by water and substances dissolved in it
+or it can penetrate an algal cell [73]. As light permeates in the deeper
+layers, its intensity attenuates. This intensity attenuation is a function
+(Beer-Lambert law) of the incident irradiation (I0) on the surface, a con-
+stant X called attenuation coefficient (range 0.15 m−1 to 0.6 m−1) and
+the depth of the culture system (Z) [45,73]. Another significant factor in
+microalgae growth refers to the photosynthetic efficiency. The gross
+photosynthetic efficiency amounts to ~27%. However, various ineffi-
+ciencies and loss mechanisms (such as respiratory CO2 losses and
+photo-utilization efficiency) decrease this number, resulting in a maxi-
+mum theoretical efficiency of ~20% [73,90]. Incident light is also affected
+from land efficiency, which amounts to 98% in optimal conditions [90].
+For optimal cell proliferation (i.e. ‘green stage’) of H. pluvialis, a tem-
+perature of 20 °C and a saturation intensity of 250 μmol m−2 s−1 are
+proposed [34]. Saturation intensity refers to the light intensity value,
+above which (slightly greater) irreversible damage of the parts in
+algae cells that are responsible for photosynthesis occurs, leading to a
+reduction of the biomass growth rate [83]. This phenomenon is called
+photoinhibition. For the accumulation of astaxanthin in the intracellular
+environment (i.e. ‘red stage’) the stress environmental conditions of in-
+creased light intensity and temperature are required. At 27 °C H.
+pluvialis has demonstrated the highest astaxanthin production, while
+the saturation intensity at these temperature levels corresponds to
+500 μmol m−2 s−1 [27,34].
+Like all photosynthetic organisms, microalgae (in photoautotrophic
+nutritional mode) need CO2 as a Carbon source, which will be converted
+into chemical energy inside the algal cell [42,101]. Microalgae can cap-
+ture CO2 mainly from three different sources: 1) Atmospheric CO2; 2)
+Fig. 1. Flow chart of the methods.
+177
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+CO2 included in gas emissions from industrial processes (e.g. flue- and
+flaring gases); and 3) fixed CO2 in the form of soluble carbonates (e.g.,
+NaHCO3 and Na2CO3) [11]. For high biomass productivity, a CO2 concen-
+tration that exceeds 2.2 mg/l is required [46]. Based on the average
+chemical composition of algal biomass (CH1·83O0.48N0.11), approximate-
+ly 1.8 tons of CO2 are needed in order to harvest 1 ton of algal biomass
+[15,42,101]. In oxygenic photosynthesis the uptake of CO2 results in
+the production of molecular Oxygen, which doesn't facilitate microalgae
+growth. In fact, dissolved Oxygen is labeled as a ‘waste’ product, which
+at higher concentrations than air saturation values can obstruct the cap-
+ture of CO2 and cause photo-oxidative damage to algal cells, affecting
+consequently algal growth [64]. This is a significant issue for microalgae
+especially for cultivation in PBRs, where algal broth is isolated in a
+closed environment and Oxygen cannot escape easily. The molecular
+Oxygen limit, above which microalgae suffer, ranges from 25–40 mg/l
+of water [46,102]. In this paper, it was assumed that CO2 needs were fa-
+cilitated by supplying the hybrid system with flue gases. In both cities
+extensive industrial activity takes place emitting considerable amount
+of flue gases, which could be exploited to meet CO2 needs during pro-
+duction. Regarding concentrations, the average values of CO2 and O2
+existing in flue gas were taken into account; namely, 10% v/v for CO2
+(range is 5%–15%) and 3% v/v for O2 (range is 2.5–3.5%) [7,101].
+As for acidity, in a hybrid system comprising by a tubular PBR and a
+raceway pond complex, Li et al. [52] propose for the tubular PBR (‘green
+stage’) a pH of 7.5, while for the raceway pond (‘red stage’) increased pH
+of 8.0 maintained by controlled addition of CO2.
+3.1.3. Growth medium and cell composition
+Besides light absorption and CO2 supply, the growth medium needs
+a sufficient supply of macro- and micronutrients, which will serve the
+role of fertilizers. These fertilizers are inoculated in the culture system
+in the form of chemical compounds, synthesizing the so called ‘initial
+medium recipe’ [32]. Since the hybrid system, consists of a tubular
+PBR and a raceway pond complex, this paper adopted the ‘initial medi-
+um recipe’ proposed by Li et al. [52], who used in their study the same
+hybrid system for cultivation. It contains 10 mM KNO3, 2 mM
+Na2HPO4, 0.5 mM CaCl2, 0.5 mM MgSO4, 2 mM NaHCO3, 50 μM H3BO3,
+50 μM EDTA, 10 μM MnCl2, 5 μM FeCl3, 2 μM Na2MnO4, 1.5 μM NaVO3,
+0.8 μM ZnSO4, 0.4 μM CuSO4, 0.2 μM CoCl2, 10 μg/l biotin, 1 μg/l vitamin
+B12. Using the different atomic masses, the elemental composition of
+the initial recipe as well as the respective weight percentages can be cal-
+culated (see Table 1).
+In order to maintain optimal growth during the ‘green stage’, nitrate
+concentrations up to 10 mM are required [33]. Encystement of the green
+cells and astaxanthin accumulation are induced by nutrient deprivation
+along with high light intensity and temperature. It is reported that ni-
+trate concentrations in the growth medium during ‘red stage’ should
+vary between 2.4 mM and 6.6 mM [30,71]. Since the ‘initial medium rec-
+ipe’ contains 10 mM KNO3 during the ‘green stage’, a potassium nitrate
+concentration of 6.6 mM was adopted for the ‘red stage’. This value cor-
+responds to 66% of the initial nitrate concentration. It was assumed that
+the rest chemical compounds of the medium recipe would be deprived
+to this quota during ‘red stage’. In that way, we determined the elemen-
+tal composition of the aplanospores, which is not mentioned in the lit-
+erature yet but is needed for calculation of the mass balances.
+Regarding ‘green stage’ the elemental biomass composition is similar
+to the ones of most green microalgae strains and is already known
+(see Table 2).
+3.2. Harvesting phase
+Harvesting of algal biomass constitutes a critical part within the pro-
+duction line, since it usually represents 20–30% of the total production
+costs [5,11,16,58,65,81]. High harvesting costs are due to various algal
+features that make harvesting of algal biomass difficult: 1) Low
+microalgae cell densities in the broth (typically mass concentrations
+are in the range of 0.3–5 g/l); 2) the small size of most algal cells (typi-
+cally in the range of 2–40 μm); 3) the negatively charged algal cell sur-
+face that results in a stable dispersed state of the algal suspension; and
+4) the fast growth rates of microalgae, which require frequent harvest-
+ing compared to terrestrial plants [5,11,21,51,62]. To date, there is hard-
+ly a harvesting method that is economically viable and energy efficient
+simultaneously [5,62]. There are two methodologies to follow in the
+harvesting process: 1) A two-step approach, where the algal suspension
+is primarily thickened to slurry consisting of 2–7% of the total
+suspended solids (TSS). Afterwards, the slurry is further dewatered to
+a cake comprising of 15–25% TSS; 2) a single-step approach, where
+thickening and dewatering processes are merged [5,11,94]. Microalgae
+harvesting currently involves mechanical (gravity sedimentation, flota-
+tion, filtration and centrifugation), chemical (coagulation/flocculation),
+biological (bio-flocculation) and to a lesser extent, electrical based
+methods (electrophoresis) [5,94].
+In this paper, a two-step approach employing disk-stack centrifuga-
+tion at 13,000 g and gravity sedimentation as a preliminary step (set-
+tling) was selected for the process model. Centrifugation is the most
+energy intensive and consequently expensive method, limiting its ap-
+plicability only for the recovery of high-value products, such as highly
+unsaturated fatty acids, pigments for pharmaceuticals and cosmetics
+and high-value nutritional metabolites [5]. Nonetheless, its operational
+times are rapid, it can be applied to the majority of algal strains and it is
+not associated with cell composition changes and contamination. Espe-
+cially, when combined with gravity sedimentation (preliminary step) it
+is considered as the most reliable process [5,66,81,86]. Furthermore,
+Table 1
+Composition of the initial medium recipe.
+Element
+Weight (grams/l)
+Weight (%)
+Oxygen (O)
+0.745
+48.32
+Potassium (K)
+0.39
+25.29
+Nitrogen (N)
+0.141
+9.14
+Sodium (Na)
+0.138
+8.95
+Phosphorus (P)
+0.062
+4.02
+Carbon (C)
+0.03
+1.95
+Sulfur (S)
+0.016
+1.04
+Magnesium (Mg)
+0.012
+0.78
+Hydrogen (H)
+0.005
+0.32
+Chlorine (Cl)
+0.0013
+0.08
+Manganese (Mn)
+0.00066
+0.04
+Boron (B)
+0.00055
+0.04
+Iron (Fe)
+0.00028
+0.02
+Vanadium (V)
+0.000077
+0.00
+Zinc (Zn)
+0.000052
+0.00
+Copper (Cu)
+0.000025
+0.00
+Cobalt (Co)
+0.000012
+0.00
+Table 2
+General elemental microalgae biomass composition after ‘green’ and ‘red stage’ (adjusted
+information from [23,30,33,52,82]).
+Element
+‘Green stage’ weight (%)
+‘Red stage’ weight (%)
+Carbon (C)
+45.90
+53.30
+Oxygen (O)
+29.00
+30.10
+Hydrogen (H)
+8.20
+5.40
+Nitrogen (N)
+8.10
+5.40
+Potassium (K)
+4.90
+3.20
+Phosphorus (P)
+1.20
+0.80
+Sulfur (S)
+0.80
+0.50
+Iron (Fe)
+0.70
+0.50
+Sodium (Na)
+0.60
+0.40
+Magnesium (Mg)
+0.60
+0.40
+Chlorine (Cl)
+0.00
+0.00
+Manganese (Mn)
+0.00
+0.00
+Boron (B)
+0.00
+0.00
+Vanadium (V)
+0.00
+0.00
+Zinc (Zn)
+0.00
+0.00
+Copper (Cu)
+0.00
+0.00
+Cobalt (Co)
+0.00
+0.00
+178
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+disk-stack centrifugation constitutes an ideal method for species with
+size between 3–30 μm and suspended solids in the broth between
+0.02–0.05% [62]. Considering the size of a H. pluvialis cell (i.e. 20 μm)
+as well as the calculated concentration of suspended solids in the ‘red
+stage’ (i.e. 0.035%, see Section 4.2)1 in association with the high TSS con-
+centration of disk-stack centrifugation (15% combined with gravity sed-
+imentation), this method is ideal for an astaxanthin production line [37,
+42,65,94,109]. Implementing disk-stack centrifugation at 13,000 g, a
+biomass recovery efficiency that exceeds 95% can be achieved [40].
+3.3. Extraction phase
+One of the main obstacles to fully taking advantage of astaxanthin
+and channel it into the market refers to the ability to successfully and ef-
+ficiently extract the pigment from the algal cake. The major component
+of the tough outer (exine) walls of plant spores and pollen grains is
+called sporopollenin. H. pluvialis cells are characterized by a thick sporo-
+pollenin wall, which impedes astaxanthin extraction from the intracel-
+lular part [59]. Extraction phase can be divided into three main
+processes: 1) Cell disruption; 2) dehydration; and 3) recovery of the de-
+sired metabolite [70]. In this study, bead milling was chosen in order to
+disrupt the cell. This method is most effective and energy wise, when
+biomass concentration after harvesting in the algal cake is between
+100 and 200 g/l [35].2 After algal cell walls have been disrupted, biomass
+must be further processed rapidly, or it can be spoiled within few hours.
+Thus, dehydration is a process applied prior to recovery of the desired
+metabolite, in order to extend the shelf-life of the algal biomass [58,
+65]. Spray drying has been labeled as the most appropriate method to
+dry high-value microlagal products [11,62]. The dry biomass (in pow-
+der) recovery efficiency of this method exceeds 95% [50]. After spray
+drying, the moisture content in ‘red’ biomass corresponds to 5% [78].
+By the time the cell wall is disrupted and the biomass is fully dried,
+the intracellular content is protected only by the thin cell membrane
+and the recovery of the desired product is possible. Supercritical fluid
+extraction (SFE) is a modern and a widely accepted method to recover
+high value metabolites from microalgae that are destined for the phar-
+maceutical and nutraceutical sector [60,91]. The main principle behind
+this method is the utilization of supercritical fluid, whose physicochem-
+ical properties are between those of a liquid and a gas [63]. Carbon diox-
+ide is considered as an ideal compound for this process, since its critical
+temperature and pressure (31.1 °C and 7.4 MPa) are relatively low com-
+pared to others, while due to its gaseous behavior in room temperature
+it can be easily removed after recovery [19,60,84]. Several studies have
+reported experiments on supercritical CO2 extraction for the recovery of
+astaxanthin from H. pluvialis. In this study, we assumed that H. pluvialis
+cells were subjected into supercritical CO2 extraction at a temperature
+of 60 °C and a pressure of 30 MPa, while using ethanol (9.4%) as a co-sol-
+vent. This is a method proposed by Valderrama et al. [95] resulting in an
+astaxanthin recovery efficiency of 97%. The waste product (i.e. residual
+biomass) after supercritical CO2 extraction is a light brown powder
+rich in chemical compounds that can be used as a high quality bio-fertil-
+izer [78].
+Usually, the final product is a semi-solid extract called oleoresin,
+which comprises by 10–20% astaxanthin. However, most academic pa-
+pers assume that both synthetic and algal astaxanthin can be isolated
+from petrochemicals and biomass as a pure substance (95–100%) re-
+spectively. The same assumption was made in this paper in order our
+methods and results to be adjustable and comparable to reference
+values. Assuming total isolation of the carotenoid from biomass, it can
+also be assumed that the algal residue can be channeled as a whole
+into the market.
+3.4. Schematic view of the process model
+The central idea behind the creation of the model is to translate inci-
+dent solar irradiation into biomass productivity using the Higher
+Heating Value (HHV). The amount of sunlight absorbed is the energy
+stored in the biomass [73]. The HHV is the amount of energy (i.e.
+heat) released during the combustion of a specified amount of a sub-
+stance. In case of microalgae biomass, HHV could be considered as the
+solar energy metabolized by the primary compositions (lipids, carbohy-
+drates and proteins), translated into heat, which is released when one
+unit of biomass is burned in a device, such as a combustion boiler. In
+other words, dividing solar energy uptake (in MJ) with the HHV (in
+MJ/kg), the biomass productivity can be calculated. Depending on the
+concentration of the primary compositions HHV can be determined
+[90]. This paper assumed a chemical composition with 40% lipids, 40%
+carbohydrates and 20% proteins for both stages [54,90]. Each fraction
+has a specific calorific value called Lower Heating Value (LHV), see
+Table 3 [90]. Using the LHV of each composition as well as their fraction
+in the microalgae cell, HHV can be calculated using the following formu-
+la:
+HHV ¼ fLLHVL þ fCLHVC þ fPLHVP
+ð1Þ
+Cultivation constitutes the most important part of the model, since
+algae growth is the most complex process to be modeled. Thus, we de-
+veloped a model that shows the following two features: The first illus-
+trates seasonal fluctuation of the annual ‘wet’ biomass productivity
+after cultivation; and the second determines the annual astaxanthin
+yield after employing harvesting and extraction for the selected
+locations.
+‘Wet’ biomass productivity is the dry biomass prior to harvesting
+and extraction. It constitutes in principle, the amount of dry biomass
+existing in the broth during cultivation phase. Besides incident solar ir-
+radiation that is subjected to various inefficiencies and loss mecha-
+nisms, the model takes into account the impact of the temperature
+into the system. Furthermore, the impact of nutrients on optimal algae
+growth and astaxanthin accumulation as well as the equalization of
+the broth's volume between the two culture systems were also consid-
+ered. ‘Wet’ biomass productivity can be eventually calculated as fol-
+lows:
+PRODWET ¼ ηDISTRIBUTIONREFL  PAR  PE  LEFFTEFFECTFNUTRIENTSFEQ  SUN
+HHV
+ð2Þ
+Determining the astaxanthin yield that can be achieved in the select-
+ed locations, ‘wet’ productivity has to be subjected into the different re-
+covery efficiencies (RE) associated with the harvesting and extraction
+phases. Last but not least, an average astaxanthin concentration of
+2.5% (range is 1–4%) existed in the dry biomass, is assumed (see Fig.
+2) [52,55,57,112]. Consequently, the astaxanthin yield can be calculated
+as follows:
+Astaxanthin yield ¼ PRODWETRECENTRREBEADRESPRAYRECO2%CASTAX
+ð3Þ
+The description of each abbreviation depicted in formulas 2 and 3
+can be found in Table 4.
+1 The calculated concentration of TSS prior disk-stack centrifugation (i.e. 0.035% or
+0.35 g/l) resembles significantly with the respected value (0.4 g/l) mentioned by Li et al.
+[52]), who conducted actual experiments using the same combination of cultivation
+systems.
+2 The concentration after gravity sedimentation and disk-stack centrifugation amounts
+to 15% or 150 g/l.
+Table 3
+Microalgae biomass fractions, net calorific values and HHV (adjusted by [54,90]).
+Composition
+Fraction (f)
+LHV (MJ/kg)
+HHV (MJ/kg)
+Lipids (L)
+40%
+38.3
+23.6
+Carbohydrates (C)
+40%
+13
+Proteins (P)
+20%
+15.5
+179
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+Fig. 2. Flow chart of the microalgae process model.
+180
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+4. Results
+4.1. Biomass productivity and astaxanthin yield
+The model ran two times, one for the ‘green’ and one for the ‘red
+stage’. For optimal growth in the ‘green stage’, solar intensity on surface
+and in depth Z should be below saturation point, since exceeding this
+point results in photoinhibition and consequently to a reduction of the
+biomass growth rate. Therefore, it is assumed that all through ‘green
+stage’, solar intensities values above 250 μmol m−2 s−1 do not contrib-
+ute to ‘green’ biomass production and were not taken into account. This
+decision goes in line with various studies such as the one from
+Domínguez-Bocanegra et al. [25] and Zhekisheva et al. [112], who
+state that maximum growth of H. pluvialis has been obtained under con-
+tinuous illumination of 177 and 75 μmol m−2 s−1 respectively. On the
+other hand, in the ‘red stage’, the adverse condition of high solar inten-
+sities is needed to inhibit cell proliferation and induce astaxanthin accu-
+mulation. Thus, the values of solar intensity on surface and in depth Z
+should exceed the saturation point. Several papers go along with this
+statement, such as the one from Dragoş et al. [26] and from Garcia-
+Malea et al. [32], who stressed H. pluvialis cells under 630 μmol m−2 s−1
+1 and 350–2500 μmol m−2 s−1 for intracellular astaxanthin accumula-
+tion respectively. Therefore, all through ‘red stage’, solar intensities
+under 500 μmol m−2 s−1 do not contribute to astaxanthin accumulation
+and were not taken into account.
+The annual ‘wet’ biomass productivities for Livadeia and Amster-
+dam, during the ‘green stage’, amount to 45.71 t/ha/year and 31.33 t/
+ha/year respectively. On the other hand, during ‘red stage’, taking into
+account that inhibition of algae growth leads to the death and sedimen-
+tation of a significant amount of cells a noteworthy decrease of ‘red’ bio-
+mass productivity can be noticed [39,52]. In fact, the ‘red’ biomass
+productivity for Livadeia amounted to 18.28 t/ha/year, while the one
+for Amsterdam reached 6.15 t/ha/year. Applying the recovery efficien-
+cies during harvesting and extraction phases and taking into account
+the intracellular astaxanthin concentration (i.e. 2.5%) the monthly
+astaxanthin yield can be calculated (see Fig. 3).
+Highest monthly differences in astaxanthin yield between the selected
+locations can be observed during summer. This is because solar intensity
+values for Amsterdam did not surpass saturation point, above which
+astaxanthin is accumulated, to a great extent as occurred in Livadeia.
+The annual astaxanthin yields for Livadeia and Amsterdam were calculat-
+ed 426 kg/year and 143 kg/year respectively. Li et al. [52] conducted a bi-
+ennial production of astaxanthin on a pilot scale, cultivating H. pluvialis
+using the same systems all through production line as assumed in this
+paper. The pilot facility was established in Shenzhen, China, a city located
+at 22°32′00″ N/114°8′00″ E, with an annual average temperature of 22 °C,
+Table 4
+Process model input.
+Definition
+Abbreviation
+Value
+Source
+Horizontal
+tubular PBR (‘green stage’)
+Raceway pond
+(‘red stage’)
+Average daily irradiance/month
+SUN
+[74,48]
+Distribution of sunlight (per hour)
+ηDISTRIBUTION
+[74]
+Photon Flux Density conversion factora
+FCON
+4.82 ∗106 μmol/m2 s/MJ/m2 s
+[45,82]
+Uptake after reflection
+REFL
+88%
+90%
+[6,76]
+Percentage PARb
+PAR
+43%
+[42,73,82]
+Culture system depth
+Z
+0.05 m
+0.3 m
+[15,47]
+Attenuation coefficientc
+Χ
+0.38 m−1
+[45,73]
+Saturation intensity
+ISAT
+250 μmol/m2 s
+500 μmol/m2 s
+[34]
+Gross photosynthetic efficiency
+PEGROSS
+27%
+[73]
+CO2 respiration losses
+R
+30%
+[113]
+Average temperature
+TAVG
+[69,48]
+Temperature amplitude
+TAMPL
+[69,48]
+Water temperature factor
+FTEMP
+0.9
+[89]
+Optimal water temperature
+TOPT
+20 °C
+27 °C
+[34]
+Effective temperature factor
+K
+0.007
+[44]
+Factor nutrients
+FNUTRIENTS
+1.00
+0.66
+[−]
+Volume equalization factor
+FEQ
+15
+1
+[−]
+Higher heating value
+HHVALGAE
+23.6 MJ/kg
+(see Table 3)
+Optimal land efficiency
+LEFF
+98%
+[90]
+Biomass recovery efficiency disk-stack centrifugationd
+RECENTR
+[−]
+98%
+[40]
+Biomass recovery efficiency bead millingd
+REBEAD
+[−]
+100%
+[−]
+Biomass recovery efficiency spray dryingd
+RESPRAY
+[−]
+98%
+[50]
+Astaxanthin recovery efficiency supercritical CO2 extractiond
+RECO2
+[−]
+97%
+[95]
+Astaxanthin concentration in biomass
+%CASTAX
+[−]
+2.5%
+[112]
+Hourly irradiance
+SUNHOURLY
+=REFL ∗SUN ∗ηDISTRIBUTION ∗PAR
+[−]
+Solar intensity on pond/reactor
+top-surface
+I0
+=(SUNHOURLY/3600) ∗FCON
+[−]
+Solar intensity on pond/reactor in depth Z
+IZ
+=I0 ∗e−X ∗Z
+[73]
+Photo-utilization efficiency on surface (Bush equation)
+ηPUS
+=(ISAT/I0) ∗[(ln(I0/ISAT) + 1)]
+[90]
+Photo-utilization efficiency in depth Z (Bush equation)
+ηPUZ
+=(ISAT/IZ) ∗[(ln(IZ/ISAT) + 1)]
+[90]
+Average photo-utilization efficiency
+ηPUAVG
+=(ηPUS + ηPUZ)/2
+[−]
+Photosynthetic efficiency
+PE
+=PEGROSS ∗ηPUAVG ∗(1 −R)
+[89,90]
+Net captured sunlight per hour
+SUNNET
+=SUNHOURLY ∗PE ∗LEFF
+[90]
+Water temperature
+TWATER
+=FTEMP∗[TAVG −TAMPL ∗cos(2π ∗hour/24)]
+[89]
+Effective temperature
+TEFFECT
+=e^[−K ∗(TWATER −TOPT)2]
+[44]
+Wet Productivity (g/m2/day)
+PRODDAY_WET
+=1000 ∗Σ(TEFFECT ∗FNUTRIENTS ∗FEQ ∗SUNNET)/HHVALGAE
+[−]
+Wet productivity (t/ha/month)
+PRODMONTH_WET
+=0.3 ∗PRODDAY
+[−]
+Astaxanthin yield (t/month)
+ASTAXMONTH
+=PRODMONTH_WET ∗RECENTR ∗REBEAD ∗RESPRAY ∗RECO2 ∗%CASTAX
+[−]
+a Average value of the conversion factor (4.5–5.14 μmol m−2 s−1).
+b Average value of PAR (40–45%).
+c Average value of the attenuation coefficient (0.15–0.6 m−1).
+d Average values for the recovery efficiencies during harvesting and extraction phases.
+181
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+2200 h/year sunshine time and about 5000 MJ/m2 annual solar radiation
+[36,52]. Based on the estimated process parameters, Li et al. [52] scaled up
+the pilot operation and estimated that an astaxanthin production of
+900 kg/2 ha/year at 2.5% could be achieved. In order to validate the pro-
+cess model, we run the model for Shenzhen, considering solar radiation
+and temperature data for the Chinese city. The process model calculated
+a theoretical astaxanthin productivity of 926 kg/2 ha/year. It is evident
+that for the same location, a remarkable resemblance between the theo-
+retical value and the one from an actual facility occurs.
+4.1.1. Sensitivity analysis
+Sensitivity analysis was conducted in order to identify which param-
+eters used in the process model are critical for the calculation of
+astaxanthin productivity. Parameters analyzed in this study include ir-
+radiance, temperature, photon flux density, attenuation coefficient,
+water and effective temperature factors, and HHV. Figs. 4 and 5 present
+the results of the sensitivity analysis for the selected locations. Each
+curve indicates the change in astaxanthin productivity associated with
+the variation of a parameter (range of variation is between −30% and
+30%), while all other parameters are kept unaltered. It is clear that for
+both locations temperature is the most sensitive parameter. This is the
+reason, why large algal astaxanthin production facilities are not
+established on sites that experience only high incident solar radiation
+(e.g. on high altitudes with little cloud cover), but in combination with
+high average temperatures as well (e.g. Cyanotech in Hawaii and
+Algatechnologies in Israel) [4,20]. Further parameters that significantly
+affect astaxanthin production calculation refer to the empirical factors
+for water and effective temperatures (see Table 4). These factors are ap-
+proximated by Sukenik et al. [89] and James & Boriah [44] in their theo-
+retical models on algal growth, meaning that the level of uncertainty is
+high. This paper did not considered uncertainties for all data used in the
+process model. However, a detailed examination of these uncertainties
+may be valuable in the future for other purposes.
+4.2. Mass balances
+The ‘initial medium recipe’ comprises by different macro- and
+micronutrients. The demand for the macronutrients (KNO3, Na2HPO4,
+NaHCO3, MgSO4) was calculated separately, while the demand of
+micronutrients was calculated as a whole. For the ‘green stage’, the me-
+dium renewal rate mentioned by Li et al. [52] for Shenzhen (25%) was
+adopted for Livadeia, since both cities experience similar solar radiation
+in annual basis. Considering that nutrients' uptake by algal cells and
+solar intensity have a proportionate linear behavior, the medium re-
+newal rate for Amsterdam was calculated at 18% [18,104]. Regarding
+red stage the medium renewal rate was decreased applying the nutrient
+Fig. 4. Annual astaxanthin productivity relative to different parameters variations (Livadeia).
+Fig. 3. Monthly astaxanthin yield.
+182
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+deprivation factor (0.66). The utilization efficiency of nutrients amounts
+to 75% for raceway ponds, while for the horizontal tubular PBR, the re-
+spective value equals to 90% [106,107]. The operation days correspond
+to 360 in an annual basis.
+In this paper, the general rule for CO2 demand is implemented: In
+order to produce 1 ton of algal biomass, 1.8 tons of CO2 are needed.
+CO2 utilization efficiency amounts to 75% for the horizontal tubular
+PBR and 35% for the raceway pond [2,87,103]. The rest is degassed
+(25% and 65% respectively). Using the densities of CO2 (1.84 kg/m3)
+and O2 (1.33 kg/m3) as well as concentrations in flue gases, the amount
+of O2 (existed in flue gases) entering the hybrid system was calculated
+as well. CO2 uptake during photosynthesis results in production of mo-
+lecular Oxygen, which inhibits cell proliferation at high concentrations
+(see Section 3.1.2). Removing the excess molecular Oxygen (labeled as
+waste product) is imperative in order to ensure continuous algal
+growth. The produced molecular Oxygen was calculated using the
+generic algal stoichiometry during oxygenic photosynthesis.3 The
+molecular Oxygen limit, above which microalgae suffer, ranges from
+25–40 mg/l of water. Using an average value of this range (i.e. 32 mg/l
+of water), the suffering limit as well as the amount of molecular Oxygen
+to be extracted were determined (see Fig. 6 and Table 5). In tubular PBR
+this process is accomplished in the degassing zone, while in raceway
+ponds it happens naturally since raceways are open to the atmosphere.
+An aspect that was not taken into account refers to de-oxygenation due
+to respiration in dark conditions.
+The second inflow of CO2 in the production line refers to supercriti-
+cal CO2 extraction (CO2 enhanced with ethanol as co-solvent at 9.4%)
+during extraction phase. Using data from Valderrama et al. [95], a
+trend-line was created in order to calculate the amount of solvent per
+kg of feed (i.e. dried ‘red’ biomass) at 2.5% astaxanthin content. The sol-
+vent/feed ratio (kg/kg) was calculated at 20.12.
+Algae require considerable amounts of water in order to grow and
+thrive. The organisms themselves are 80–85% water (cellular water)
+[66]. Besides water incorporated in the algal cell, most algae grow in aque-
+ous suspension. The suspended solids are proven to be marginal. Typically
+miroalgal biomass varies from 0.02–0.05% in raceway ponds and between
+0.1%–0.5% in tubular PBRs [42,109]. Taking into account the average of
+these values (i.e. 0.035%–0.35 g/l and 0.3%–3 g/l respectively) as well as
+evapotranspiration losses, the water demand was calculated. No evapo-
+transpiration losses were assumed for the tubular PBR, since it is a closed
+system. Regarding harvesting phase, considering the fraction of
+suspended solids in the algal cake (i.e. 15%) after applying disk-stack
+3 Photosynthesis in microalgae is similar to that in green plants. It is a reaction driven by
+light energy, in which Carbon dioxide, water and nutrients are converted to algal
+biomass,
+Oxygen
+and
+Hydrogen
+cations
+[46]:
+CO2+0.71H2O+0.12NH4
++
+{CH1.78O0.36N0.12}+1.18O2+0.12H+. Using the molecular masses
+the correlation between moles and actual masses can be determined.
+Fig. 6. Flow chart of the mass in- and outflows throughout the astaxanthin production process.
+Fig. 5. Annual astaxanthin productivity relative to different parameters variations (Amsterdam).
+183
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+centrifugation, the water in the cake was determined. In order to realize a
+water-intensive process such as algal cultivation, a sustainable production
+pathway (water management on irrigation systems) must be established
+[96,97]. Thus, water recycling after harvesting phase is considered. This
+strategy not only decreases water demand but improves financial figures
+as well. However, recycled water may be of lower quality (due to toxic
+agents) decreasing microalgae growth rate [31]. As during ‘green stage’
+optimal cell proliferation is desired, this paper examines water recycling
+only for the ‘red stage’. Water recycling occurs after harvesting phase
+and the average recycling efficiency has been estimated at 75% [38]. The
+moisture content in the ‘red’ biomass, after implementing spray drying,
+amounts to 5% [78].
+4.3. Energy requirements
+Energy consumption involves power consumption for the different
+operations of the production line. Literature energy values were
+adjusted to the boundaries of the bio-refinery and considering the bio-
+mass-astaxanthin productivities along with mass balances as bench-
+mark values, the annual energy requirements of the production line
+were determined (see Table 6).
+The tubular PBR fence and the raceway pond use a different system
+(i.e. airlift system and paddlewheels respectively) for continuous turbu-
+lent flow (24 h) in order to ensure homogenization of the culture. The
+mixing/circulation in the airlift system, is associated with a power con-
+sumption of 170 (W/mBROTH
+3
+) [1]. On the other hand, a power consump-
+tion of 18–54 kWh/ha/day is proposed for the paddlewheel [46]. An
+average value of 36 kWh/ha/day was adopted in this paper. The energy
+needs to introduce flue gases in the hybrid system can be expressed as
+the energy requirements of CO2 capture and compression from flue
+gases. The energy needs of CO2 capture and compression from flue
+gases at 13% v/v amounts to 0.2 KWh/kgCO2 [53]. In this study, this refer-
+ence value was assumed for both the airlift system and the submerged
+aerators. Molecular Oxygen produced during photosynthesis hampers
+microalgae growth and, thus, it has to be removed. In the raceway
+pond, dissolved Oxygen, is removed naturally, since the pond is open to
+the atmosphere. On the other hand, in tubular PBRs, Oxygen is separated
+from liquid in a degassing zone and blown off through an exhaust of the
+airlift system [1]. The annual power consumption for the degassing zone
+in a tubular PBR with an airlift system has been calculated from Jonker
+& Faaij [46] at 47 MWh/ha. Water pumps are employed in order to fill
+and maintain the water levels in the hybrid system all through cultivation
+phase. In this study, it is assumed that the pumps introducing water into
+the hybrid system or transporting the broth (including water recycling)
+are of the same energy intensity [85]: 0.09 kWh/m3. Furthermore, it is im-
+perative the tubular PBR be cooled down in order to ensure microalgae's
+health during ‘green stage’. Power consumption for PBR cooling corre-
+sponds to 270 MWh/ha/year as Li et al. [52] have reported for Shenzhen.
+This value was assumed for Livadeia, which experiences similar environ-
+mental conditions. For Amsterdam the respective value was calculated
+proportionately at 162 MWh/ha/year. Cooling in the raceway pond is
+achieved by evaporation [15].
+For the harvesting phase gravity sedimentation and disk-stack cen-
+trifugation at 13,000 g was selected, resulting in an algal cake of 15%
+Table 5
+Mass balances during production process.
+Mass balances
+(t/ha/year)
+Livadeia
+Amsterdam
+Horizontal
+tubular PBR
+(‘green stage’)
+Raceway
+pond
+(‘red stage’)
+Horizontal
+tubular PBR
+(‘green stage’)
+Raceway
+Pond
+(‘red stage’)
+Cultivation phase
+‘Wet’ biomass
+productivity
+45.71
+18.28
+31.33
+6.15
+KNO3
+4.3
+10.7
+2.1
+2.2
+Na2HPO4
+1.2
+3
+0.5
+0.6
+NaHCO3
+0.7
+1.8
+0.4
+0.4
+MgSO4
+0.3
+0.6
+0.1
+0.1
+Micronutrients
+0.1
+0.2
+0.04
+0.05
+CO2 demand
+(from flue gases)
+109.1
+90.6
+74.9
+30.9
+CO2 degassed
+27.3
+58.9
+18.7
+20.1
+O2 inoculated
+(from flue gases)
+23.6
+19.6
+16.2
+6.7
+O2 degassed
+5.9
+12.7
+4.1
+4.4
+Photosynthetic
+molecular O2
+70.2
+27.2
+48.2
+9.3
+Molecular O2
+suffering limit in
+growth medium
+0.5
+2
+0.3
+0.8
+O2 to be extracted
+69.7
+25.2
+47.9
+8.5
+Broth
+15,237
+63,544
+10,443
+23,800
+Water
+15,191
+63,526
+10,412
+23,793
+Water
+evapotranspirated
+0
+11,316
+0
+6228
+Harvesting phase
+Biomass in algal cake
+0
+17.91
+0
+6.03
+Water in cake after
+centrifugation
+0
+101
+0
+34
+Water removal
+employing
+centrifugation
+0
+63,425
+0
+23,759
+Water recycling
+0
+47,569
+0
+17,819
+Extraction phase
+Dry biomass
+0
+17.56
+0
+5.91
+Water in the powder
+after spray drying
+0
+0.9
+0
+0.3
+Water removal after
+spray drying
+0
+130.1
+0
+43.7
+CO2 demand
+supercritical CO2
+extraction
+0
+320.1
+0
+107.7
+Ethanol (9.4%) as
+co-solvent
+supercritical CO2
+extraction
+0
+33.2
+0
+11.2
+Table 6
+Energy requirements during production process.
+Energy requirements
+Annual power
+consumption
+(MWh)
+Livadeia
+Amsterdam
+Horizontal
+tubular PBR
+(‘green stage’)
+Raceway
+pond
+(‘red stage’)
+Horizontal
+tubular PBR
+(‘green stage’)
+Raceway
+pond
+(‘red stage’)
+Cultivation phase
+Mixing/Circulation
+62.1
+13
+42.6
+13
+Flue gases supply
+21.8
+18.1
+15
+6.2
+O2 removal
+47
+0
+47
+0
+Water/broth
+pumping
+2.7
+10.1
+1.9
+3.3
+Cooling
+270
+–
+162
+–
+Total cultivation
+phase
+444.8
+291
+Harvesting phase
+Disk-stack
+centrifugation
+63.5
+23.8
+Extraction phase
+Bead milling
+114.6
+38.6
+Spray drying
+44
+14.8
+Supercritical CO2
+extraction
+84.3
+28.3
+Total extraction
+phase
+242.9
+81.7
+Grand total energy
+needs
+751.2
+396.5
+184
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+TSS. Molina Grima et al. [65] have reported a power consumption of
+1 kWh/mBROTH
+3
+using a Westfalia self-cleaning disk stack centrifuge.
+No energy requirements are reported for gravity sedimentation.
+For the recovery of astaxanthin bead milling, spray drying and super-
+critical CO2 extraction were employed. Razon & Tan [80] have reported a
+power consumption range between 2.8 and 10 kWh per kg of algal cake
+for bead milling. An average value (6.4 kWh/kg) was assumed. Regarding
+energy requirements during spray drying and supercritical CO2 extraction
+enhanced with ethanol at 9.4% as co-solvent, Pérez-López et al. [78] have
+calculated a value of 82.7 kWh and 158.25 kWh per 0.8 kg of astaxanthin
+as the end product respectively. These values were adjusted to our pro-
+duction calculated by the process model.
+4.4. Economic performance
+In this study, the economic performance all through production line
+involves a profit and loss (P&L) analysis. A P&L analysis is a financial state-
+ment that summarizes the revenues, costs and expenses incurred during
+a specific period of time. A significant aspect regarding astaxanthin pro-
+duction revolves around the reduction of production costs. Thus, three
+scenarios were created in order to assess cost efficiency. The worst case
+scenario did not involve any cost reduction policies. The base case scenar-
+io is the one described in the methodology and involved water recycling
+and CO2 exploitation derived by flue gases (see Section 4.2). Flue gases
+are a waste product that is associated with significant pollution issues. A
+company that exploits CO2 instead of being emitted to the atmosphere
+would not pay for the raw material but only for distribution, decreasing
+consequently production costs. The best case scenario refers to the base
+case scenario in conjunction with the use of solar panels (panel specifica-
+tions: 250 W, 15% conversion efficiency, 1.65 m2) in order to meet the
+total energy needs. It should be pointed out that one of the biggest
+astaxanthin producers worldwide, Algatechnologies from Israel, uses
+solar power as the primary source of energy for the facility's operation
+[4]. In this paper CAPEX and OPEX for the base case scenario are demon-
+strated (see Tables 7 and 8). Literature values for CAPEX and OPEX were
+either selected as reported or adjusted to the different outcomes [75].
+The costs associated with industrial power for the worst and base case
+scenarios amounts to €0.13/kWh and €0.089/kWh for Livadeia and Am-
+sterdam respectively [28]. The costs of water for industrial purposes in
+all scenarios amount to €0.81/m3 and €1.00/m3 for Livadeia and Amster-
+dam respecrively [29,100]. The labor was assumed to include fifteen
+workers, four supervisors and two marketing experts at two shifts per
+day. The salary of the personnel was adjusted to the basic wages of each
+expertise for the selected locations [77,92]. When needed costs in $US
+were translated into Euros, using the exchange rate for September 2015.
+This amounts to 0.88 (€/$US) [105].
+The scenario analysis resulted in three different production costs
+(including depreciation)4 per kg of astaxanthin for the selected loca-
+tions. For Livadeia production costs amount to €1857/kgASTAX, €1725/
+kgASTAX and €1536/kgASTAX for the worst-, base- and best case scenario
+respectively. The respective values for Amsterdam were calculated at
+€6723/kgASTAX, €6571/kgASTAX and €6403/kgASTAX. Stimulating sustain-
+able development (best case scenario) within the boundaries of the sys-
+tem, production costs were reduced by 18% and 5% for Livadeia and
+Amsterdam respectively. Li et al. [52] have also conducted a financial
+analysis for large scale photoautotrophic astaxanthin production in
+Table 7
+Capital expenditures of the bio-refinery (base case scenario).
+CAPEX (€/ha)
+Livadeia
+Amsterdam
+Tubular
+PBR
+Raceway
+pond
+Tubular
+PBR
+Raceway
+pond
+Equipment costs
+Medium supply station
+21,120
+[−]
+21,120
+[−]
+Medium feed pumps
+23,060
+[−]
+23,060
+[−]
+Medium filter unit
+15,840
+[−]
+15,840
+[−]
+Photobioreactors
+633,600
+[−]
+633,600
+[−]
+Airlift system
+37,400
+[−]
+37,400
+[−]
+Raceway pond
+[−]
+17,700
+[−]
+17,700
+Paddlewheel
+[−]
+7000
+[−]
+7000
+CO2 supply system
+2640
+3900
+2640
+3900
+CO2 storage tank
+35,200
+35,200
+Sedimentation tank
+10,000
+10,000
+Disk-stack centrifuge
+58,000
+50,000
+Centrifuge feed pump
+11,390
+4340
+Harvest biomass conveyor
+belt
+12,500
+12,500
+Harvesting storage tank
+17,600
+17,600
+Bead miller
+60,000
+60,000
+Spray dryer
+26,400
+26,400
+Supercritical CO2 extraction
+facility
+85,000
+85,000
+Packaging line
+20,000
+20,000
+Laboratory equipment
+80,000
+80,000
+Total equipment costs
+1,178,350
+1,163,300
+Fixed capital costs
+Land acquisition
+25,000
+25,000
+45,000
+45,000
+Land preparation
+1000
+1000
+1000
+1000
+Piping
+232,670
+9100
+232,670
+9100
+Electrical
+77,550
+3030
+77,550
+3030
+Buildings
+114,060
+3030
+114,060
+3030
+Installation
+228,100
+6070
+228,100
+6070
+Instrumentation and control
+77,550
+6070
+77,550
+6070
+Engineering & Supervision
+199,930
+199,930
+Total fixed capital costs
+1,009,160
+1,049,160
+Contractor's feea
+218,750
+221,250
+Grand total CAPEX
+2,406,260
+2,433,710
+a The contractor’s fee is usually estimated at 10% of the total equipment and fixed
+capital costs.
+Table 8
+Annual operational expenses during the production process (base case scenario).
+OPEX (€/year)
+Livadeia
+Amsterdam
+Tubular
+PBR
+Raceway
+pond
+Tubular
+PBR
+Raceway
+pond
+Cultivation phase
+KNO3
+1890
+4710
+930
+970
+Na2HPO4
+850
+2110
+350
+420
+NaHCO3
+150
+400
+90
+90
+MgSO4
+30
+60
+10
+10
+Micronutrients
+180
+350
+70
+90
+CO2 distribution (flue gases)
+5000
+5000
+Water (including recycling)
+12,300
+580
+10,410
+0
+Power mixing/circulation
+8070
+1690
+3790
+1160
+Power flue gases supply
+2830
+2350
+1340
+550
+Power O2 removal
+6110
+0
+4180
+0
+Power water pumping
+Power cooling
+350
+35,100
+1310
+0
+170
+14,420
+290
+0
+Harvesting phase
+Power disk-stack
+centrifugation
+8250
+2120
+Extraction phase
+Power bead milling
+14,900
+3440
+Power spray drying
+5720
+1320
+Power supercritical CO2
+extraction
+10,960
+2520
+Workers
+153,000
+337,500
+Supervisors
+120,000
+180,000
+Marketing (salespersons)
+45,000
+75,000
+Maintenance
+20,000
+20,000
+Insurance
+15,000
+15,000
+Power laboratory &
+Buildings
+5000
+5000
+Other repairs
+10,000
+10,000
+Total OPEX
+494,250
+696,240
+4 Depreciation for the worst- and base case scenario is the same, since CAPEX does not
+change. Regarding best case scenario depreciation was increased due to the solar panels.
+Depreciation was calculated for a time span of 10 years, meaning 10% annually.
+185
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+Shenzhen. They have calculated a value of $718/kgASTAX or €632/kgASTAX
+(reference scenario). It is evident that production costs per kg
+astaxanhin in Shenzhen are less than half compared to the respective
+ones in Livadeia. This can be attributed to two factors: 1) Astaxanthin
+productivity in Shenzen is double than the one calculated for Livadeia
+(see Section 4.1); 2) Labor, land and utility costs in China are significant-
+ly lower than the ones from Western countries. For instance, labor costs
+(considering the same number of people) in Shenzhen were calculated
+by Li et al. [52] at €112,000/year, while for Livadeia and Amsterdam they
+amount to €318,000/year and €592,500/year respectively. Western
+countries are unable to compete the friendly environment in terms of
+productions costs that China can offer to the industries. In Fig. 7 the sce-
+nario analysis is portrayed, presenting the impact of the different cate-
+gories that compose production costs.
+The cornerstone of the P&L statement refers to the return of invest-
+ment (ROI) for the selected locations (see Tables 9 and 10, base case sce-
+nario is presented). ROI reflects the potential of a microalgae production
+company to offset the CAPEX, and constitutes a valuable tool to assess its
+viability from a business point of view. The formula to calculate ROI is
+given below:
+ROI ¼
+CAD
+CAPEX  100%
+ð4Þ
+In order to assess in depth the economic viability of a potential compa-
+ny, the return of investment (ROI) was calculated for the three scenarios
+and for different market prices of pure astaxanthin (i.e. 1600,5 2000, 3000,
+4000, 5000, 6000 and 7000 ($/kgASTAX), see Section 1). Furthermore, be-
+sides channeling astaxanthin into the market, it is assumed that the resid-
+ual biomass could be exploited from an economic point of view as well.
+The residual biomass could be channeled to the market for bio-fertilizer
+purposes. An average market price of the biomass for bio-fertilizers
+(€30–60/kg) was assumed. This price amounted to €45/kgBIOMASS.
+CAD refers to the cash available for distribution to shareholders and
+is the subtraction between EBITDA and corporate taxes. EBITDA is one of
+the most important indicators of a company's financial performance.
+EBITDA is essentially the net income before interest, taxes, depreciation,
+and amortization, and can be used to analyze and compare profitability
+between companies and industries because it eliminates the effects of
+financing and accounting decisions. In this paper, it was assumed that
+no loan was taken, but an external investor provided the company
+with the capital needed. Therefore, no amortization, interest expense
+debt and interest income on cash are taken into account.
+ROI for Livadeia was calculated at 17.8–63.79%, 19.46–65.45% and
+20.83–62.93% for the worst-, base- and best case scenario. The respec-
+tive values for Livadeia are −14.55–7.51%, −13.65–8.4% and −11.24–
+9.43%. Comparing the different values of ROI for the selected locations,
+it can be noticed that only in Livadeia a potential microalgae company
+is viable for the whole range of astaxanthin market prices, including
+Fig. 7. Scenarios analysis regarding astaxanthin production costs.
+Table 9
+P&L statement for Livadeia (base case scenario).
+Price(€)/kg
+astaxanthin
+1408
+1760
+2640
+3520
+4400
+5280
+6160
+kg
+astaxanthin
+426
+426
+426
+426
+426
+426
+426
+Price(€)/kg
+biomass
+45
+45
+45
+45
+45
+45
+45
+kg
+biomass
+17,130
+17,130
+17,130
+17,130
+17,130
+17,130
+17,130
+Gross revenue
+1,370,658
+1,520,610
+1,895,490
+2,270,370
+2,645,250
+3,020,130
+3,395,010
+VAT (23%)
+315,251
+349,740
+435,963
+522,185
+608,408
+694,630
+780,852
+Total revenues
+1,055,407
+1,170,870
+1,459,527
+1,748,185
+2,036,843
+2,325,500
+2,614,158
+OPEX
+494,250
+494,250
+494,250
+494,250
+494,250
+494,250
+494,250
+EBITDA
+561,157
+676,620
+965,277
+1,253,935
+1,542,593
+1,831,250
+2,119,908
+Depreciation (10%)
+240,626
+240,626
+240,626
+240,626
+240,626
+240,626
+240,626
+EBIT
+320,531
+435,994
+724,651
+1,013,309
+1,301,967
+1,590,624
+1,879,282
+Interest expense debt
+Interest income on cash
+EBT
+320,531
+435,994
+724,651
+1,013,309
+1,301,967
+1,590,624
+1,879,282
+Tax (29%)
+92,954
+126,438
+210,149
+293,860
+377,570
+461,281
+544,992
+EAT
+227,577
+309,556
+514,502
+719,449
+924,396
+1,129,343
+1,334,290
+CAD
+468,203
+550,182
+755,128
+960,075
+1,165,022
+1,369,969
+1,574,916
+CAPEX
+2,406,260
+2,406,260
+2,406,260
+2,406,260
+2,406,260
+2,406,260
+2,406,260
+ROI
+19.46%
+22.86%
+31.38%
+39.90%
+48.42%
+56.93%
+65.45%
+5 Average market price of both synthetic and natural astaxanthin in 2014 ($447 million
+for 280 metric tons).
+186
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+residual biomass exploitation from the economic point of view as well
+(see Fig. 8). On the other hand, poor ROI in Amsterdam can be mainly
+attributed to the lower biomass productivity, which in turn resulted in
+a lower astaxanthin yield compared to the one of Livadeia. Under a spe-
+cific threshold of astaxanthin yield, viability of the company cannot be
+achieved for all market prices. We agree that in Amsterdam natural pho-
+toautotrophic cultivation is not an attractive option for commercial
+astaxanthin production. Economic viability for the whole range of
+astaxanthin market prices could be either achieved if solar radiation
+and temperature are further enhanced, using for instance artificial illu-
+mination and temperature control devices or by switching to heterotro-
+phic/mixotrophic
+metabolism.
+Both
+alternatives
+will
+result
+in
+significantly higher operational costs. However, they could be offset by
+the higher astaxanthin productivity, which will result in higher reve-
+nues. Thus, enhanced cultivation with artificial illumination for one or
+even both stages or switching to another metabolism that does not re-
+quire sunlight, needs further investigation.
+Costs for synthetic astaxanthin have been estimated at $1000/
+kgASTAX or €880/kgASTAX [52]. Although high economic viability is prov-
+en for Livadeia, it can be noticed that the annual costs per kg of natural
+astaxanthin are approximately double as much the synthetic alterna-
+tive, even for the best case scenario (i.e. €1536/kgASTAX). This means
+that for facilities established in the EU, natural astaxanthin cannot com-
+pete the synthetic one yet, at least as an additive to fish feed for
+pigmentation. Algae-derived astaxanthin is attractive in the commercial
+point of view only as a food supplement.
+5. Conclusions and discussion
+This paper examined three aspects of large scale natural astaxanthin
+production using the algal strain H. pluvialis: 1) the construction of a
+theoretical process model that calculates astaxanthin production
+employing natural photoautotrophic metabolism; 2) the mass-energy
+flows associated with the production process; and 3) economic perfor-
+mance of a potential company that wants to be established in the mar-
+ket, creating a facility in the EU. The model calculated the annual
+astaxanthin yield for two European cities of the same climatic zone
+(temperate) but with different environmental regimes, assuming a hy-
+brid system (covering an area of 2 ha) for cultivation. The yield was cal-
+culated at 426 kg/year and 143 kg/year for Livadeia and Amsterdam
+respectively. Consequently, equator countries are more suitable for
+astaxanthin production. This statement is also enhanced by the loca-
+tions, where the most important natural astaxanthin producers have
+built their facilities for photoautotrophic cultivation. Cyanotech has its
+facilities in Hawaii, while Algatechnologies in the south part of Israel
+[4,20]. Validity of the model was assessed by running the model for an
+established facility in Shenzhen, China, using environmental data for
+the Chinese city. It was found that theoretical and actual astaxanthin
+Table 10
+P&L statement for Amsterdam (base case scenario).
+Price(€)/kg
+Astaxanthin
+1408
+1760
+2640
+3520
+4400
+5280
+6160
+kg
+Astaxanthin
+143
+143
+143
+143
+143
+143
+143
+Price(€)/kg
+Biomass
+45
+45
+45
+45
+45
+45
+45
+kg
+Biomass
+5763
+5763
+5763
+5763
+5763
+5763
+5763
+Gross revenue
+460,679
+511,015
+636,855
+762,695
+888,535
+1,014,375
+1,140,215
+VAT (21%)
+96,743
+107,313
+133,740
+160,166
+186,592
+213,019
+239,445
+Total revenues
+363,936
+403,702
+503,115
+602,529
+701,943
+801,356
+900,770
+OPEX
+696,240
+696,240
+696,240
+696,240
+696,240
+696,240
+696,240
+EBITDA
+−332,304
+−292,538
+−193,125
+−93,711
+5703
+105,116
+204,530
+Depreciation (10%)
+243,371
+243,371
+243,371
+243,371
+243,371
+243,371
+243,371
+EBIT
+−575,675
+−535,909
+−436,496
+−337,082
+−237,668
+−138,255
+−38,841
+Interest expense debt
+Interest income on cash
+EBT
+−575,675
+−535,909
+−436,496
+−337,082
+−237,668
+−138,255
+−38,841
+Tax (25%)a
+0
+0
+0
+0
+0
+0
+0
+EAT
+−575,675
+−535,909
+−436,496
+−337,082
+−237,668
+−138,255
+−38,841
+CAD
+−332,304
+−292,538
+−193,125
+−93,711
+5703
+105,116
+204,530
+CAPEX
+2,433,710
+2,433,710
+2,433,710
+2,433,710
+2,433,710
+2,433,710
+2,433,710
+ROI
+−13.65%
+−12.02%
+−7.94%
+−3.85%
+0.23%
+4.32%
+8.40%
+a For negative earnings before taxes (EBT) taxes are zero.
+Fig. 8. Development of ROI for the selected locations as function of the different astaxanthin market prices.
+187
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+yield resemble significantly. Therefore, we agree that the process model
+can be rendered as a valid tool for biomass productivity calculation of
+every microalgal strain, if adjustments on model inputs (e.g. modifying
+saturation intensities) are made.
+Based on the biomass productivity calculated by the process model,
+the mass- and by extension energy flows all through production process
+were calculated. Regarding mass flows, it is evident that microalgae cul-
+tivation is associated with high fresh water consumption. In fact, it was
+calculated that for Livadeia and Amsterdam a supply of 63,526 m3/year
+and 23,793 m3/year is required. These values correspond to the water
+volume of 20 and 8 Olympic pools respectively in an annual basis. This
+constitutes significant water consumption, especially if we take into ac-
+count that usual large scale microalgae facilities are bigger than 10 ha. In
+order to decrease water footprint, this paper implemented water
+recycling for the ‘red stage’, resulting in significant water- and conse-
+quently production costs savings in an annual basis. However, inevita-
+ble water loss during the production process may result in
+waterlogging and increased salinity in agricultural fields as Valipour
+[96] claims. Thus, irrigation management associated with water-inten-
+sive agriculture activities, such as microalgae cultivation are of particu-
+lar significance [93,98,99].
+A detailed discussion on the energy requirements all through pro-
+duction process is presented as well. Tubular PBR cooling is the most en-
+ergy-intensive process throughout the production line for both
+locations (270 MWh/ha/year and 162 MWh/ha/year for Livadeia and
+Amsterdam respectively). This confirms the rule of thumb, that cultiva-
+tion in PBRs is associated with the highest costs during the production
+process [63]. Furthermore, this study did not include indirect energy
+consumption. Any energy consumption is labeled as ‘indirect’ if the ac-
+tual burning of fossil fuels or consumption of the energy is off-site. An
+investigation on this technical aspect would provide a rounded view
+of all energy needs that accompany a microalgae facility.
+Regarding economic performance, a Profit and Loss (P&L) analysis was
+conducted. The P&L statement ended with the return of investment (ROI)
+for the different market prices of astaxanthin applying three scenarios.
+Stimulating eco-friendly manufacturing within the boundaries of the pro-
+duction process by employing water recycling and exploitation of flue
+gases CO2 as well as solar power to satisfy the total energy needs, produc-
+tion costs dropped by 18% and 5% for Livadeia and Amsterdam respective-
+ly. Nevertheless, it was found that only in Livadeia viability of a microalgae
+company would be ensured, for the whole range of market prices. This
+highlights the significance of a warm climate, when cultivating
+microalgae photoautotrophically. The P&L analysis assesses the economic
+performance only for the first year. However, projections of this perfor-
+mance show the actual potential of the company in the global market.
+Thus, detailed long-run business forecasts would constitute a valuable
+asset for future viability of microalgae ventures. Furthermore, even if
+high economic potential is proven for Livadeia, costs per kg of astaxanthin
+for all scenarios could not compete adequately the synthetic alternative
+(€880/kg) in the feeding sector. The more expensive natural astaxanthin
+would result in overpriced fishes in the market, which is not desirable by
+the public especially in a period of recession. On the other side, most con-
+sumers probably do not realize that most of the salmonids, shrimps, lob-
+sters and crayfishes found in the supermarkets nowadays are farmed
+introducing astaxanthin derived by petrochemicals. As long as public
+stays uninformed on the advantages of natural astaxanthin over the syn-
+thetic one, natural astaxanthin is condemned to remain at b1% of the
+global market. Therefore, future policies should support research and
+marketing initiatives regarding natural astaxanthin, in order to educate
+public on the beneficial properties of the most powerful antioxidant,
+gaining the place it deserves in the market.
+In retrospect, natural astaxanthin production derived by H. pluvialis
+that is cultivated in sites characterized by high solar radiation and
+high temperatures is an attractive venture for dietary supplements
+and cosmetics. Nonetheless, for the EU natural astaxanthin is not a com-
+petitive alternative to synthetic one for aquaculture yet. Looking ahead,
+as society stimulates a transition towards ‘green’ solutions and taking
+into account that the global market is estimated to skyrocket in the
+forthcoming years, it is worth investigating further the different possi-
+bilities to produce this carrotenoid naturally at lower costs; for instance,
+focusing in energy efficiency within the different production stages and
+considering other types of renewable energy.
+Potential domination of natural astaxanthin over the synthetic alter-
+native will offer high quality fisheries that metabolize this pigment in
+their nutrition and will expand the applications in the pharmaceutical/
+nutraceutical/cosmetics sector as well.
+References
+[1] F.G. Acién, J.M. Fernández Sevilla, J.A. Sánchez Pérez, E. Molina Grima, Y. Chisti, Air-
+lift-driven external-loop tubular photobioreactors for outdoor production of
+microalgae: assessment of design and performance, Chem. Eng. Sci. 56 (8)
+(2001) 2721–2732, http://dx.doi.org/10.1016/S0009-2509(00)00521-2.
+[2] F.G. Acién, J.M. Fernández, J.J. Magán, E. Molina, Production cost of a real
+microalgae production plant and strategies to reduce it, Biotechnol. Adv. 30 (6)
+(2012) 1344–1353, http://dx.doi.org/10.1016/j.biotechadv.2012.02.005.
+[3] C. Aflalo, Y. Meshulam, A. Zarka, S. Boussiba, On the relative efficiency of two- vs.
+one-stage production of astaxanthin by the green alga Haematococcus pluvialis,
+Biotechnol. Bioeng. 98 (2007) 300–305.
+[4] Algatechnologies, About Us, 2015 (Retrieved June 17, 2015, from) http://www.
+algatech.com/about.asp?cat=004_.
+[5] A.I. Barros, A.L. Gonçalves, M. Simões, J.C.M. Pires, Harvesting techniques applied to
+microalgae: a review, Renew. Sust. Energ. Rev. 41 (2014) 1489–1500, http://dx.doi.
+org/10.1016/j.rser.2014.09.037.
+[6] A. Ben-Amotz, Presentation: “Large Scale Open Algae Ponds” NREL-AFOSR Work-
+shop Algae Workshop February. Arlington, Virginia, 2008.
+[7] M. Beychok, Fossil Fuel Combustion Flue Gases, 2012 (Retrieved April 20, 2015,
+from) http://www.eoearth.org/view/article/171355/.
+[8] M.a. Borowitzka, High-value products from microalgae—their development and
+commercialisation, J. Appl. Phycol. 25 (3) (2013) 743–756, http://dx.doi.org/10.
+1007/s10811-013-9983-9.
+[9] S.
+Boussiba,
+A.
+Vonshak,
+Astaxanthin
+accumulation
+in
+the
+green
+alga
+Haematococcus pluvialis, Plant Cell Physiol. 32 (1991) 1077–1082.
+[10] S. Boussiba, A. Vonshak, Z. Cohen, A. Richmond, Culturing Cells for Production of
+Astaxanthin; Collecting the Cells Grown Cultivating under Conditions Suitable for
+Induction and Accumulation of Astaxanthin in Cells, (1991), 2000.
+[11] L. Brennan, P. Owende, Biofuels from microalgae—a review of technologies for
+production, processing, and extractions of biofuels and co-products, Renew.
+Sust. Energ. Rev. 14 (2010) 557–577, http://dx.doi.org/10.1016/j.rser.2009.
+10.009.
+[12] F.G. Camacho, J.G. Rodríguez, A.S. Mirón, M.C.C. García, E.H. Belarbi, Y. Chisti, E.M.
+Grima, Biotechnological significance of toxic marine dinoflagellates, Biotechnol.
+Adv. 25 (2) (2007) 176–194, http://dx.doi.org/10.1016/j.biotechadv.2006.11.008.
+[13] B. Capelli, U. Jenkins, G.R. Cysewski, Role of astaxanthin in sports nutrition, Nutri-
+tion and Enhanced Sports Performance 2013, p. 465.
+[14] K.H.M. Cardozo, T. Guaratini, M.P. Barros, V.R. Falcão, A.P. Tonon, N.P. Lopes, ... E.
+Pinto, Metabolites from algae with economical impact, Comp. Biochem. Physiol.
+C Pharmacol. 146 (2007) 60–78, http://dx.doi.org/10.1016/j.cbpc.2006.05.007.
+[15] Y. Chisti, Biodiesel from microalgae, Biotechnol. Adv. 25 (3) (2007) 294–306,
+http://dx.doi.org/10.1016/j.biotechadv.2007.02.001.
+[16] L. Christenson, R. Sims, Production and harvesting of microalgae for wastewater
+treatment, biofuels, and bioproducts, Biotechnol. Adv. 29 (6) (2011) 686–702,
+http://dx.doi.org/10.1016/j.biotechadv.2011.05.015.
+[17] A.F. Clarens, E.P. Resurreccion, M.a. White, L.M. Colosi, Environmental life cycle
+comparison of algae to other bioenergy feedstocks, Environ. Sci. Technol. 44 (5)
+(2010) 1813–1819, http://dx.doi.org/10.1021/es902838n.
+[18] C.A. Conover, R.T. Poole, R.W. Henley, Light and Fertilizer Recommendations for the In-
+terior Maintenance of Acclimatized Foliage Plants, University of Florida IFAS, 1991 (Re-
+trieved April 13, 2015, from) http://mrec.ifas.ufl.edu/foliage/resrpts/rh_91_7.htm.
+[19] M. Cooney, G. Young, N. Nagle, Extraction of bio-oils from microalgae, Sep. Purif.
+Rev. 38 (4) (2009) 291–325, http://dx.doi.org/10.1080/15422110903327919.
+[20] Cyanotech, Cyanotech's Facility, 2015 (Retrieved June 17, 2015, from) http://www.
+cyanotech.com/company/facility.html.
+[21] M.K. Danquah, L. Ang, N. Uduman, N. Moheimani, G.M. Forde, Dewatering of
+microalgal culture for biodiesel production: exploring polymer flocculation and
+tangential flow filtration, J. Chem. Technol. Biotechnol. 84 (7) (2009)
+1078–1083, http://dx.doi.org/10.1002/jctb.2137.
+[22] J.A. Del Campo, H. Rodríguez, J. Moreno, M.Á. Vargas, J. Rivas, M.G. Guerrero, Accu-
+mulation of astaxanthin and lutein in Chlorella zofingiensis (Chlorophyta), Appl.
+Microbiol. Biotechnol. 64 (6) (2004) 848–854, http://dx.doi.org/10.1007/s00253-
+003-1510-5.
+[23] E. Del Río, F.G. Acién, M.C. García-Malea, J. Rivas, E. Molina-Grima, M.G. Guerrero,
+Efficient one-step production of astaxanthin by the microalga Haematococcus
+pluvialis in continuous culture, Biotechnol. Bioeng. 91 (7) (2005) 808–815,
+http://dx.doi.org/10.1002/bit.20547.
+[24] E. Del Río, F.G. Acién, M.C. García-Malea, J. Rivas, E. Molina-Grima, M.G. Guerrero,
+Efficiency assessment of the one-step production of astaxanthin by the microalga
+Haematococcus pluvialis, Biotechnol. Bioeng. 100 (2) (2007) 397–402, http://dx.
+doi.org/10.1002/bit.21770.
+188
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+[25] A.R. Domínguez-Bocanegra, I. Guerrero Legarreta, F. Martinez Jeronimo, A.
+Tomasini Campocosio, Influence of environmental and nutritional factors in the
+production of astaxanthin from Haematococcus pluvialis, Bioresour. Technol. 92
+(2004) 209–214, http://dx.doi.org/10.1016/j.biortech.2003.04.001.
+[26] N. Dragoş, V. Bercea, A. Bica, B. Drugǎ, A. Nicoarǎ, C. Coman, Astaxanthin produc-
+tion from a new strain of Haematococcus pluvialis grown in batch culture, Ann.
+Rom. Soc. Cell Biol. 15 (2) (2010) 353–361.
+[27] T.J. Evens, R.P. Niedz, G.J. Kirkpatrick, Temperature and irradiance impacts on the
+growth, pigmentation and photosystem II quantum yields of Haematococcus
+pluvialis (Chlorophyceae), J. Appl. Phycol. 20 (2008) 411–422, http://dx.doi.org/
+10.1007/s10811-007-9277-1.
+[28] Eurostat, File:Half-Yearly Electricity and Gas Prices, Second Half of Year, 2012–14
+(EUR per kWh) YB15.Png — Statistics Explained, 2015 Retrieved June 15, 2015,
+from http://ec.europa.eu/eurostat/statistics-explained/index.php/File:Half-yearly_
+electricity_and_gas_prices_second_half_of_year,_2012%E2%80%9314_(EUR_per_
+kWh)_YB15.png.
+[29] EYATH, Invoice Prices — Greece, 2015 (Retrieved June 19, 2015, from) http://www.
+eyath.gr/swift.jsp?CMCCode=060202.
+[30] J. Fábregas, A. Otero, A. Maseda, A. Domínguez, Two-stage cultures for the produc-
+tion of astaxanthin from Haematococcus pluvialis, J. Biotechnol. 89 (1) (2001)
+65–71, http://dx.doi.org/10.1016/S0168-1656(01)00289-9.
+[31] W. Farooq, W.I. Suh, M.S. Park, J.W. Yang, Water use and its recycling in microalgae
+cultivation for biofuel application, Bioresour. Technol. 184 (2015) 73–81, http://dx.
+doi.org/10.1016/j.biortech.2014.10.140.
+[32] M.C. García-Malea, C. Brindley, E. Del Río, F.G. Acién, J.M. Fernández, E. Molina,
+Modelling of growth and accumulation of carotenoids in Haematococcus pluvialis
+as a function of irradiance and nutrients supply, Biochem. Eng. J. 26 (2–3)
+(2005) 107–114, http://dx.doi.org/10.1016/j.bej.2005.04.007.
+[33] M.C. García-Malea, F.G. Acién, J.M. Fernández, M.C. Cerón, E. Molina, Continuous
+production of green cells of Haematococcus pluvialis: modeling of the irradiance ef-
+fect, Enzym. Microb. Technol. 38 (7) (2006) 981–989, http://dx.doi.org/10.1016/j.
+enzmictec.2005.08.031.
+[34] L. Giannelli, H. Yamada, T. Katsuda, H. Yamaji, Effects of temperature on the
+astaxanthin productivity and light harvesting characteristics of the green alga
+Haematococcus pluvialis, J. Biosci. Bioeng. 119 (3) (2015) 345–350, http://dx.doi.
+org/10.1016/j.jbiosc.2014.09.002.
+[35] H.C. Greenwell, L.M.L. Laurens, R.J. Shields, R.W. Lovitt, K.J. Flynn, Placing microalgae
+on the biofuels priority list: a review of the technological challenges, J. R. Soc. Interface
+7 (46) (2010) 703–726, http://dx.doi.org/10.1098/rsif.2009.0322.
+[36] Greenstream Publishing, Solar Irradiance - Calculate the Solar Energy Available on
+your Site, 2015 (Retrieved March 28, 2015, from) http://solarelectricityhandbook.
+com/solar-irradiance.html.
+[37] W. Gu, X. Xie, S. Gao, W. Zhou, G. Pan, et al., Comparison of different cells of
+Haematococcus pluvialis reveals an extensive acclimation mechanism during its
+aging process: from a perspective of photosynthesis, PLoS One 8 (6) (2013),
+e67028, http://dx.doi.org/10.1371/journal.pone.0067028.
+[38] B. Guieysse, Q. Béchet, A. Shilton, Variability and uncertainty in water demand and
+water footprint assessments of fresh algae cultivation based on case studies from
+five climatic regions, Bioresour. Technol. 128 (2013) 317–323, http://dx.doi.org/
+10.1016/j.biortech.2012.10.096.
+[39] P. He, J. Duncan, J. Barber, Astaxanthin accumulation in the green alga
+Haematococcus pluvialis: effects of cultivation parameters, J. Integr. Plant Biol. 49
+(4) (2007) 447–451, http://dx.doi.org/10.1111/j.1744-7909.2007.00468.x.
+[40] M. Heasman, J. Diemar, W. O'Connor, T. Sushames, L. Foulkes, Development of ex-
+tended shelf-life microalgae concentrate diets harvested by centrifugation for bi-
+valve molluscs — a summary, Aquac. Res. 31 (8–9) (2000) 637–659, http://dx.
+doi.org/10.1046/j.1365-2109.2000.00492.x.
+[41] G. Huang, F. Chen, D. Wei, X. Zhang, G. Chen, Biodiesel production by microalgal
+biotechnology, Appl. Energy 87 (1) (2010) 38–46, http://dx.doi.org/10.1016/j.
+apenergy.2009.06.016.
+[42] S. van Iersel, L. Gamba, A. Rossi, S. Alberici, B. Dehue, J. van de Staaij, A. Flammini,
+Algae-Based Biofuels: A Review of Challenges and Opportunities for Developing
+Countries, 2009 1–50.
+[43] I. Experts, Global Astaxanthin Market — Sources, Technologies and Applications, 2015.
+[44] S.C. James, V. Boriah, Modeling algae growth in an open-channel raceway, J.
+Comput. Biol. 17 (7) (2010) 895–906, http://dx.doi.org/10.1089/cmb.2009.0078.
+[45] Jannsen, M. (2002). Cultivation of Microalgae: Effect of Light/Dark Cycles on Bio-
+mass Yield (PhD thesis). Wageningen University. Wageningen, the Netherlands,
+(ISBN: 90–5808–592-9, 184 pp.)
+[46] J.G.G. Jonker, A.P.C. Faaij, Techno-economic assessment of micro-algae as feedstock
+for renewable bio-energy production, Appl. Energy 102 (2013) 461–475, http://dx.
+doi.org/10.1016/j.apenergy.2012.07.053.
+[47] O. Jorquera, A. Kiperstok, E.a. Sales, M. Embiruçu, M.L. Ghirardi, Comparative ener-
+gy life-cycle analyses of microalgal biomass production in open ponds and
+photobioreactors, Bioresour. Technol. 101 (4) (2010) 1406–1413, http://dx.doi.
+org/10.1016/j.biortech.2009.09.038.
+[48] KNMI, KNMI — Daily Weather Data for the Netherlands, 2015 (Download, Retrieved
+March 06, 2015, from) http://www.knmi.nl/climatology/daily_data/selection.cgi.
+[49] M. Koller, A. Muhr, G. Braunegg, Microalgae as versatile cellular factories for valued
+products, Algal Res. 6 (2014) 52–63, http://dx.doi.org/10.1016/j.algal.2014.09.002.
+[50] G. Leach, G. Oliveira, R. Morais, Spray-drying of Dunaliella salina to produce a ? -
+carotene rich powder, J. Ind. Microbiol. Biotechnol. 20 (2) (1998) 82–85, http://
+dx.doi.org/10.1038/sj.jim.2900485.
+[51] Y. Li, M. Horsman, N. Wu, C.Q. Lan, N. Dubois-calero, Articles : biocatalysts and bio-
+reactor design, Biotechnol. Prog. 24 (1) (2008) 815–820, http://dx.doi.org/10.
+1021/bp.070371k.
+[52] J. Li, D. Zhu, J. Niu, S. Shen, G. Wang, An economic assessment of astaxanthin pro-
+duction by large scale cultivation of Haematococcus pluvialis, Biotechnol. Adv. 29
+(6) (2011) 568–574, http://dx.doi.org/10.1016/j.biotechadv.2011.04.001.
+[53] C. Lohrey, V. Kochergin, Biodiesel production from microalgae: co-location with
+sugar mills, Bioresour. Technol. 108 (August) (2012) 76–82, http://dx.doi.org/10.
+1016/j.biortech.2011.12.035.
+[54] R.T. Lorenz, A Technical Review of Haematococcus Algae, NatuRoze Technical Bulle-
+tin, 60, Cyanotech Corporation, Hawaii, 1999 1–12.
+[55] R.T. Lorenz, G.R. Cysewski, Commercial Potential for Haematococcus Microalgae as
+a Natural Source of Astaxanthin, 182000 160–167 (April).
+[56] R.Y.N. Ma, F. Chen, Enhanced production of free trans-astaxanthin by oxidative
+stress in the cultures of the green microalga Chlorococcum sp. Process Biochem.
+36 (2001) 1175–1179, http://dx.doi.org/10.1016/S0032-9592(01)00157-1.
+[57] G. Markou, E. Nerantzis, Microalgae for high-value compounds and biofuels pro-
+duction: a review with focus on cultivation under stress conditions, Biotechnol.
+Adv. 31 (8) (2013) 1532–1542, http://dx.doi.org/10.1016/j.biotechadv.2013.07.
+011.
+[58] T.M. Mata, A.A. Martins, N.S. Caetano, Microalgae for biodiesel production and
+other applications: a review, Renew. Sust. Energ. Rev. 14 (1) (2010) 217–232,
+http://dx.doi.org/10.1016/j.rser.2009.07.020.
+[59] M.M. Mendes-Pinto, M.F.J. Raposo, J. Bowen, A.J. Young, R. Morais, Evaluation of dif-
+ferent cell disruption processes on encysted cells of Haematococcus pluvialis: ef-
+fects on astaxanthin recovery and implications for bio-availability, J. Appl. Phycol.
+13 (1) (2001) 19–24, http://dx.doi.org/10.1023/A:1008183429747.
+[60] P. Mercer, R.E. Armenta, Developments in oil extraction from microalgae, Eur. J.
+Lipid Sci. Technol. 113 (5) (2011) 539–547, http://dx.doi.org/10.1002/ejlt.
+201000455.
+[61] J.J. Milledge, Commercial application of microalgae other than as biofuels: a brief
+review, Rev. Environ. Sci. Biotechnol. 10 (1) (2011) 31–41, http://dx.doi.org/10.
+1007/s11157-010-9214-7.
+[62] J.J. Milledge, Energy Balance and Techno-Economic Assessment of Algal Biofuel
+Production Systems, 2013.
+[63] S.V. Mohan, M.P. Devi, G.V. Subhash, R. Chandra, Algae Oils as Fuels, Biofuels from
+Algae, Elsevier B.V., 2014, http://dx.doi.org/10.1016/B978-0-444-59558-4.00008-5.
+[64] E. Molina Grima, J. Fernández, F.G. Acién, Y. Chisti, Tubular photobioreactor design
+for algal cultures, J. Biotechnol. 92 (2001) 113–131, http://dx.doi.org/10.1016/
+S0168-1656(01)00353-4.
+[65] E. Molina Grima, E.-H. Belarbi, F.G.A. Fernández, A.R. Medina, Y. Chisti, Recovery of
+microalgal biomass and metabolites: process options and economics, Biotechnol.
+Adv. 20 (7) (2003) 491–515, http://dx.doi.org/10.1016/S0734-9750(02)00050-2.
+[66] C.F. Murphy, D.T. Allen, Energy-water nexus for mass cultivation of algae, Environ.
+Sci. Technol. 45 (13) (2011) 5861–5868, http://dx.doi.org/10.1021/es200109z.
+[67] Y.M.A. Naguib, Antioxidant activities of astaxanthin and related carotenoids, J.
+Agric. Food Chem. 48 (4) (2000) 1150–1154, http://dx.doi.org/10.1021/jf991106k.
+[68] K. Nguyen, Astaxanthin: a comparative case of synthetic vs. natural production,
+Chem. Biomol. Eng. Publ. Other Works 1 (1) (2013) 1–11.
+[69] NOA, Weather Forecast, 2015 (Retrieved March 06, 2015, from) http://cirrus.
+meteo.noa.gr/forecast/bolam/index.htm.
+[70] M. Olaizola, Commercial development of microalgal biotechnology: from the test
+tube to the marketplace, Biomol. Eng. 20 (4–6) (2003) 459–466, http://dx.doi.
+org/10.1016/S1389-0344(03)00076-5.
+[71] M. Orosa, D. Franqueira, A. Cid, J. Abalde, Carotenoid accumulation in
+Haematococcus pluvialis in mixotrophic growth, Biotechnol. Lett. 23 (5) (2001)
+373–378, http://dx.doi.org/10.1023/A:1005624005229.
+[72] M. Orosa, D. Franqueira, A. Cid, J. Abalde, Analysis and enhancement of astaxanthin
+accumulation in Haematococcus pluvialis, Bioresour. Technol. 96 (3) (2005)
+373–378, http://dx.doi.org/10.1016/j.biortech.2004.04.006.
+[73] M.S. Orosz, D. Forney, A Comparison of Algae to Biofuel Conversion Pathways for
+Energy Storage off-Grid, 2008.
+[74] G. Panetas, Solar irradiation data of a 7500 m2 photovoltaic park in Livadeia, Excel
+Sheet, 2015 (Athens).
+[75] G.
+Panis,
+Commercial
+Astaxanthin
+Production
+Derived
+by
+Green
+Alga
+Haematococcus pluvialis: A Microalgae Process Model and a Techno-Economic As-
+sessment all Through Production LineMaster thesis Utrecht University, Utrecht, the
+Netherlands, 2015 (117 pp.).
+[76] J.B.K. Park, R.J. Craggs, A.N. Shilton, Wastewater treatment high rate algal ponds for
+biofuel production, Bioresour. Technol. 102 (1) (2011) 35–42, http://dx.doi.org/10.
+1016/j.biortech.2010.06.158.
+[77] PayScale, Average Salary in Netherlands, 2015 (Retrieved June 19, 2015, from)
+http://www.payscale.com/research/NL/Country=Netherlands/Salary.
+[78] P. Pérez-López, S. González-García, C. Jeffryes, S.N. Agathos, E. McHugh, D. Walsh, ...
+M.T. Moreira, Life cycle assessment of the production of the red antioxidant carot-
+enoid astaxanthin by microalgae: from lab to pilot scale, J. Clean. Prod. 64 (2014)
+332–344, http://dx.doi.org/10.1016/j.jclepro.2013.07.011.
+[79] S. Qin, G.X. Liu, Z.Y. Hu, The accumulation and metabolism of astaxanthin in
+Scenedesmus obliquus (Chlorophyceae), Process Biochem. 43 (8) (2008)
+795–802, http://dx.doi.org/10.1016/j.procbio.2008.03.010.
+[80] L.F. Razon, R.R. Tan, Net energy analysis of the production of biodiesel and biogas
+from the microalgae: Haematococcus pluvialis and Nannochloropsis, Appl. Energy
+88 (10) (2011) 3507–3514, http://dx.doi.org/10.1016/j.apenergy.2010.12.052.
+[81] I. Rawat, R. Ranjith Kumar, T. Mutanda, F. Bux, Dual role of microalgae:
+phycoremediation of domestic wastewater and biomass production for sustain-
+able biofuels production, Appl. Energy 88 (10) (2011) 3411–3424, http://dx.doi.
+org/10.1016/j.apenergy.2010.11.025.
+[82] A. Richmond, Handbook of Microalgal Culture: Biotechnology and Applied Phycol-
+ogy, Blackwell Science Ltd., 2004
+189
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+
+[83] F. Rubio Camacho, F. García Camacho, J.M. Fernández Sevilla, Y. Chisti, E. Molina
+Grima, A mechanistic model of photosynthesis in microalgae, Biotechnol. Bioeng.
+81 (4) (2003) 459–473, http://dx.doi.org/10.1002/bit.10492.
+[84] F. Sahena, I.S.M. Zaidul, S. Jinap, A.A. Karim, K.A. Abbas, N.A.N. Norulaini, A.K.M.
+Omar, Application of supercritical CO2 in lipid extraction — a review, J. Food Eng.
+95 (2) (2009) 240–253, http://dx.doi.org/10.1016/j.jfoodeng.2009.06.026.
+[85] Sazdanoff, N., (2006) “Modeling and Simulation of the Algae to Biodiesel Fuel
+Cycle” Undergraduate Thesis, The Ohio State University.
+[86] K.Y. Show, D.J. Lee, J.S. Chang, Algal biomass dehydration, Bioresour. Technol. 135
+(2013) 720–729, http://dx.doi.org/10.1016/j.biortech.2012.08.021.
+[87] R. Slade, A. Bauen, Micro-algae cultivation for biofuels : cost, energy balance, envi-
+ronmental impacts and future prospects, Supplementary Information Life Cycle As-
+sessment Meta-Model Approach and Assumptions, 1 2013, pp. 1–28.
+[88] T.M. Sobczuk, F.G. Camacho, E.M. Grima, Y. Chisti, Effects of agitation on the microalgae
+Phaeodactylum tricornutum and Porphyridium cruentum, Bioprocess Biosyst. Eng. 28
+(4) (2006) 243–250, http://dx.doi.org/10.1007/s00449-005-0030-3.
+[89] A. Sukenik, R.S. Levy, Y. Levy, P.G. Falkowski, Z. Dubinsky, Optimizing algal biomass
+production in an outdoor pond: a simulation model, J. Appl. Phycol. 3 (1991)
+191–201, http://dx.doi.org/10.1007/BF00003577.
+[90] K. Sudhakar, M. Premalatha, M. Rajesh, Large-scale open pond algae biomass yield
+analysis in India: a case study, Int. J. Sustain. Energ. (2012) 1–12, http://dx.doi.org/
+10.1080/14786451.2012.710617 (March).
+[91] P. Thana, S. Machmudah, M. Goto, M. Sasaki, P. Pavasant, A. Shotipruk, Response
+surface methodology to supercritical carbon dioxide extraction of astaxanthin
+from Haematococcus pluvialis, Bioresour. Technol. 99 (8) (2008) 3110–3115,
+http://dx.doi.org/10.1016/j.biortech.2007.05.062.
+[92] T. Economics, Greece Minimum Monthly Wage|1999–2015|Data|Chart|Calendar,
+2015 (Retrieved June 19, 2015, from) http://www.tradingeconomics.com/greece/
+minimum-wages.
+[93] M.R. Tredici, Energy balance of microalgae cultures in photobioreactors and ponds,
+EU Workshop:Life Cycle Analysis of Algal Based Biofuels, 2012 (February).
+[94] N. Uduman, Y. Qi, M.K. Danquah, G.M. Forde, A. Hoadley, Dewatering of microalgal
+cultures: a major bottleneck to algae-based fuels, J. Renew. Sustain. Energy 2 (1)
+(2010), http://dx.doi.org/10.1063/1.3294480.
+[95] J.O. Valderrama, M. Perrut, W. Majewski, L. Serena, Extraction of Astaxantine and
+Phycocyanine from Microalgae with Supercritical Carbon Dioxide Extraction of
+Astaxantine and Phycocyanine from Microalgae with Supercritical Carbon Dioxide,
+2003 827–830, http://dx.doi.org/10.1021/je020128r.
+[96] M. Valipour, Drainage, waterlogging, and salinity, Arch. Agron. Soil Sci. 60 (12)
+(2014) 1625–1640, http://dx.doi.org/10.1080/03650340.2014.905676.
+[97] M. Valipour, M.A.G. Sefidkouhi, S. Eslamian, Surface irrigation simulation models: a
+review, Int. J. Hydrol. Sci. Technol. 5 (1) (2015) 51–70.
+[98] M. Valipour, A comprehensive study on irrigation management in Asia and Ocea-
+nia, Arch. Agron. Soil Sci. 61 (9) (2015) 1247–1271, http://dx.doi.org/10.1080/
+03650340.2014.986471.
+[99] M. Valipour, Future of agricultural water management in Africa, Arch. Agron. Soil
+Sci. 61 (7) (2015) 907–927, http://dx.doi.org/10.1080/03650340.2014.961433.
+[100] Vitens, Industrial Water Price in the Nethelands, 2015 (Personal communication).
+[101] B. Wang, Y. Li, N. Wu, C.Q. Lan, CO2 bio-mitigation using microalgae, Appl.
+Microbiol. Biotechnol. 79 (2008) 707–718, http://dx.doi.org/10.1007/s00253-
+008-1518-y.
+[102] J. Weissman, P.G. Raymond, J.R. Benemann, Mixing, carbon utilization and oxygen
+accumulation, Biotechnol. Bioeng. 31 (1988) 336–344.
+[103] J. Weissman, D. Tillet, R. Goebel, Design and Operation of an Outdoor Microalgae
+Test Facility, 251989 (October).
+[104] R. Wijffels, M. Barbosa, Smart Solutions to Optimize Biodiesel Production in Green
+Microalgae, Wageningen University, AlgaePARC, 2013.
+[105] X-Rates, Exchange Rates, 2015 (Retrieved June 19, 2015, from) http://www.x-
+rates.com/.
+[106] L. Xin, H. Hong-ying, G. Ke, S. Ying-xue, Effects of different nitrogen and phospho-
+rus concentrations on the growth, nutrient uptake, and lipid accumulation of a
+freshwater microalga Scenedesmus sp. Bioresour. Technol. 101 (14) (2010)
+5494–5500, http://dx.doi.org/10.1016/j.biortech.2010.02.016.
+[107] G.G. Zaimes, V. Khanna, Microalgal biomass production pathways: evaluation of
+life cycle environmental impacts, Biotechnol. Biofuels 6 (1) (2013) 88, http://dx.
+doi.org/10.1186/1754-6834-6-88.
+[108] A. Zajonc, C. Roychoudhuri, R.
+Rajarshi, R.
+Loudon, D. Finkelstein, A.
+Muthukrishnan, ... W.P. Schleich, On the dual nature of light, Optics Photonic
+News 14 (10) (2003) 1–35, http://dx.doi.org/10.1093/bjps/XVI.61.44.
+[109] C. Zamalloa, E. Vulsteke, J. Albrecht, W. Verstraete, The techno-economic potential
+of renewable energy through the anaerobic digestion of microalgae, Bioresour.
+Technol. 102 (2) (2011) 1149–1158, http://dx.doi.org/10.1016/j.biortech.2010.09.
+017.
+[110] X. Zhang, L. Pan, X. Wei, H. Gao, J. Liu, Impact of astaxanthin-enriched algal powder
+of Haematococcus pluvialis on memory improvement in BALB/c mice, Environ.
+Geochem. Health 29 (6) (2007) 483–489, http://dx.doi.org/10.1007/s10653-007-
+9117-x.
+[111] W. Zhang, J. Wang, J. Wang, T. Liu, Bioresource technology attached cultivation of
+Haematococcus pluvialis for astaxanthin production, Bioresour. Technol. 158
+(2014) 329–335, http://dx.doi.org/10.1016/j.biortech.2014.02.044.
+[112] M. Zhekisheva, A. Zarka, I. Khozin-goldberg, Z. Cohen, S. Boussiba, Inhibition of
+Astaxanthin Synthesis under High Irradiancedoes not Abolish Triacylglycerol Ac-
+cumulation in the Green Alga Haematocroccus pluvialis (Chlorofyceae), 8262005
+819–826, http://dx.doi.org/10.1111/j.1529-8817.2005.00101.x (April).
+[113] X.G. Zhu, S.P. Long, D.R. Ort, What is the maximum efficiency with which
+photosynthesis can convert solar energy into biomass? Curr. Opin. Biotechnol.
+19(Fig. 1) (2008) 153–159, http://dx.doi.org/10.1016/j.copbio.2008.02.004.
+190
+G. Panis, J.R. Carreon / Algal Research 18 (2016) 175–190
+

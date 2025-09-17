@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables (API keys, etc.)
+.env
+
+# OS files
+Thumbs.db
+
+# Temporary files
+*.tmp
+temp/

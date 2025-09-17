@@ -1,0 +1,20 @@
+{
+    "created": 1730309329,
+    "model": "llama3.2-11b-vision",
+    "usage": {
+        "prompt_tokens": 428,
+        "completion_tokens": 100,
+        "total_tokens": 528
+    },
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Boston's weather can be quite unpredictable, but I can give you a general idea of what to expect. Boston has a humid continental climate with cold winters and warm summers. Here's a breakdown of the typical weather patterns:\n\n**Seasonal Weather:**\n\n* **Winter (December to February):** Cold and snowy, with average temperatures ranging from 24\u00b0F (-4\u00b0C) to 38\u00b0F (3\u00b0C). Expect snowfall, with an average annual total of around 43 inches (109 cm",
+                "function_call": null
+            },
+            "finish_reason": "max_token"
+        }
+    ]
+}

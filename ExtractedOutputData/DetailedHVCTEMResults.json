@@ -1,0 +1,123 @@
+{
+    "countries": [
+        "Greece",
+        "Netherlands"
+    ],
+    "currencies": [
+        "euros"
+    ],
+    "target_compounds": [
+        "astaxanthin"
+    ],
+    "biomass_capacity": [
+        null
+    ],
+    "product_capacity": [
+        {
+            "Livadeia": 426,
+            "Amsterdam": 143
+        },
+        {
+            "Livadeia": 426,
+            "Amsterdam": 143
+        }
+    ],
+    "facility_area": [
+        null
+    ],
+    "capex_breakdown": [
+        {
+            "Tubular PBR": 633600,
+            "Raceway pond": 17700,
+            "CO2 supply system": 2640,
+            "CO2 storage tank": 35200,
+            "Sedimentation tank": 10000,
+            "Disk-stack centrifuge": 58000,
+            "Centrifuge feed pump": 11490,
+            "Harvest biomass conveyor belt": 12500,
+            "Harvesting storage tank": 17600,
+            "Bead miller": 60000,
+            "Spray dryer": 26400,
+            "Supercritical CO2 extraction facility": 85000,
+            "Packaging line": 20000,
+            "Laboratory equipment": 80000
+        },
+        {
+            "Tubular PBR": 633600,
+            "Raceway pond": 17700,
+            "CO2 supply system": 3900,
+            "CO2 storage tank": 35200,
+            "Sedimentation tank": 10000,
+            "Disk-stack centrifuge": 50000,
+            "Centrifuge feed pump": 4340,
+            "Harvest biomass conveyor belt": 12500,
+            "Harvesting storage tank": 17600,
+            "Bead miller": 60000,
+            "Spray dryer": 26400,
+            "Supercritical CO2 extraction facility": 85000,
+            "Packaging line": 20000,
+            "Laboratory equipment": 80000
+        }
+    ],
+    "capex_units": [
+        "euros/ha"
+    ],
+    "plant_lifespans": [
+        10
+    ],
+    "opex_breakdown": [
+        {
+            "KNO3": 1890,
+            "Na2HPO4": 850,
+            "NaHCO3": 150,
+            "MgSO4": 30,
+            "Micronutrients": 180,
+            "CO2 distribution (flue gases)": 5000,
+            "Water (including recycling)": 12300,
+            "Power mixing/circulation": 8070,
+            "Power flue gases supply": 2830,
+            "Power O2 removal": 6110,
+            "Power water pumping": 170,
+            "Power cooling": 350,
+            "Power disk-stack centrifugation": 8250,
+            "Power bead milling": 14900,
+            "Power spray drying": 5720,
+            "Power supercritical CO2 extraction": 10960,
+            "Workers": 153000,
+            "Supervisors": 120000,
+            "Marketing (salespersons)": 45000,
+            "Maintenance": 20000,
+            "Insurance": 15000,
+            "Power laboratory & Buildings": 5000,
+            "Other repairs": 10000
+        },
+        {
+            "KNO3": 4710,
+            "Na2HPO4": 2110,
+            "NaHCO3": 400,
+            "MgSO4": 60,
+            "Micronutrients": 350,
+            "CO2 distribution (flue gases)": 5000,
+            "Water (including recycling)": 580,
+            "Power mixing/circulation": 1690,
+            "Power flue gases supply": 2350,
+            "Power O2 removal": 0,
+            "Power water pumping": 0,
+            "Power cooling": 35,
+            "Power disk-stack centrifugation": 2120,
+            "Power bead milling": 3440,
+            "Power spray drying": 1320,
+            "Power supercritical CO2 extraction": 2520,
+            "Workers": 337500,
+            "Supervisors": 180000,
+            "Marketing (salespersons)": 75000,
+            "Maintenance": 20000,
+            "Insurance": 15000,
+            "Power laboratory & Buildings": 5000,
+            "Other repairs": 10000
+        }
+    ],
+    "opex_units": [
+        "euros/year"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "created": 1730371773,
+    "model": "llama3.2-11b-vision",
+    "usage": {
+        "prompt_tokens": 1225,
+        "completion_tokens": 1169,
+        "total_tokens": 2394
+    },
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "```json\n[\n  {\n    \"country\": \"Greece\",\n    \"currency\": \"euros\",\n    \"target_compound\": \"astaxanthin\",\n    \"biomass_capacity\": null,\n    \"product_capacity\": 426.0,\n    \"facility_area\": null,\n    \"plant_lifespan\": 10,\n    \"capex_units\": \"euros/ha\",\n    \"capex_breakdown\": {\n      \"Tubular PBR\": 633600.0,\n      \"Raceway pond\": 17700.0,\n      \"CO2 supply system\": 2640.0,\n      \"CO2 storage tank\": 35200.0,\n      \"Sedimentation tank\": 10000.0,\n      \"Disk-stack centrifuge\": 58000.0,\n      \"Centrifuge feed pump\": 11490.0,\n      \"Harvest biomass conveyor belt\": 12500.0,\n      \"Harvesting storage tank\": 17600.0,\n      \"Bead miller\": 60000.0,\n      \"Spray dryer\": 26400.0,\n      \"Supercritical CO2 extraction facility\": 85000.0,\n      \"Packaging line\": 20000.0,\n      \"Laboratory equipment\": 80000.0\n    },\n    \"opex_units\": \"euros/year\",\n    \"opex_breakdown\": {\n      \"KNO3\": 1890.0,\n      \"Na2HPO4\": 850.0,\n      \"NaHCO3\": 150.0,\n      \"MgSO4\": 30.0,\n      \"Micronutrients\": 180.0,\n      \"CO2 distribution (flue gases)\": 5000.0,\n      \"Water (including recycling)\": 12300.0,\n      \"Power mixing/circulation\": 8070.0,\n      \"Power flue gases supply\": 2830.0,\n      \"Power O2 removal\": 6110.0,\n      \"Power water pumping\": 170.0,\n      \"Power cooling\": 350.0,\n      \"Power disk-stack centrifugation\": 8250.0,\n      \"Power bead milling\": 14900.0,\n      \"Power spray drying\": 5720.0,\n      \"Power supercritical CO2 extraction\": 10960.0,\n      \"Workers\": 153000.0,\n      \"Supervisors\": 120000.0,\n      \"Marketing (salespersons)\": 45000.0,\n      \"Maintenance\": 20000.0,\n      \"Insurance\": 15000.0,\n      \"Power laboratory & Buildings\": 5000.0,\n      \"Other repairs\": 10000.0\n    }\n  },\n  {\n    \"country\": \"Netherlands\",\n    \"currency\": \"euros\",\n    \"target_compound\": \"astaxanthin\",\n    \"biomass_capacity\": null,\n    \"product_capacity\": 143.0,\n    \"facility_area\": null,\n    \"plant_lifespan\": 10,\n    \"capex_units\": \"euros/ha\",\n    \"capex_breakdown\": {\n      \"Tubular PBR\": 633600.0,\n      \"Raceway pond\": 17700.0,\n      \"CO2 supply system\": 3900.0,\n      \"CO2 storage tank\": 35200.0,\n      \"Sedimentation tank\": 10000.0,\n      \"Disk-stack centrifuge\": 50000.0,\n      \"Centrifuge feed pump\": 4340.0,\n      \"Harvest biomass conveyor belt\": 12500.0,\n      \"Harvesting storage tank\": 17600.0,\n      \"Bead miller\": 60000.0,\n      \"Spray dryer\": 26400.0,\n      \"Supercritical CO2 extraction facility\": 85000.0,\n      \"Packaging line\": 20000.0,\n      \"Laboratory equipment\": 80000.0\n    },\n    \"opex_units\": \"euros/year\",\n    \"opex_breakdown\": {\n      \"KNO3\": 4710.0,\n      \"Na2HPO4\": 2110.0,\n      \"NaHCO3\": 400.0,\n      \"MgSO4\": 60.0,\n      \"Micronutrients\": 350.0,\n      \"CO2 distribution (flue gases)\": 5000.0,\n      \"Water (including recycling)\": 580.0,\n      \"Power mixing/circulation\": 1690.0,\n      \"Power flue gases supply\": 2350.0,\n      \"Power O2 removal\": 0.0,\n      \"Power water pumping\": 0.0,\n      \"Power cooling\": 35.0,\n      \"Power disk-stack centrifugation\": 2120.0,\n      \"Power bead milling\": 3440.0,\n      \"Power spray drying\": 1320.0,\n      \"Power supercritical CO2 extraction\": 2520.0,\n      \"Workers\": 337500.0,\n      \"Supervisors\": 180000.0,\n      \"Marketing (salespersons)\": 75000.0,\n      \"Maintenance\": 20000.0,\n      \"Insurance\": 15000.0,\n      \"Power laboratory & Buildings\": 5000.0,\n      \"Other repairs\": 10000.0\n    }\n  }\n]\n```",
+                "function_call": null
+            },
+            "finish_reason": "max_token"
+        }
+    ]
+}

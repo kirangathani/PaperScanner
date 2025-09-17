@@ -1,0 +1,9 @@
+llamaapi==0.1.36
+openai==1.52.1
+pdfplumber==0.11.4
+PyMuPDF==1.24.13
+PyPDF2==2.10.5
+pypdf==5.1.0
+nougat-ocr==0.1.17
+requests==2.32.3
+python-dotenv==1.0.0

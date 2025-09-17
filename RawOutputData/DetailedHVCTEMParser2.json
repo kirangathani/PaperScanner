@@ -1,0 +1,20 @@
+{
+    "created": 1730365775,
+    "model": "llama3.2-11b-vision",
+    "usage": {
+        "prompt_tokens": 29491,
+        "completion_tokens": 1000,
+        "total_tokens": 30491
+    },
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "Here is the extracted information in the requested JSON format:\n\n```\n{\n  \"countries\": [\"Greece\", \"Netherlands\"],\n  \"currencies\": [\"euros\"],\n  \"target_compounds\": [\"astaxanthin\"],\n  \"biomass_capacity\": [null],\n  \"product_capacity\": [\n    {\"Livadeia\": 426, \"Amsterdam\": 143},\n    {\"Livadeia\": 426, \"Amsterdam\": 143}\n  ],\n  \"facility_area\": [null],\n  \"capex_breakdown\": [\n    {\n      \"Tubular PBR\": 633600,\n      \"Raceway pond\": 17700,\n      \"CO2 supply system\": 2640,\n      \"CO2 storage tank\": 35200,\n      \"Sedimentation tank\": 10000,\n      \"Disk-stack centrifuge\": 58000,\n      \"Centrifuge feed pump\": 11490,\n      \"Harvest biomass conveyor belt\": 12500,\n      \"Harvesting storage tank\": 17600,\n      \"Bead miller\": 60000,\n      \"Spray dryer\": 26400,\n      \"Supercritical CO2 extraction facility\": 85000,\n      \"Packaging line\": 20000,\n      \"Laboratory equipment\": 80000\n    },\n    {\n      \"Tubular PBR\": 633600,\n      \"Raceway pond\": 17700,\n      \"CO2 supply system\": 3900,\n      \"CO2 storage tank\": 35200,\n      \"Sedimentation tank\": 10000,\n      \"Disk-stack centrifuge\": 50000,\n      \"Centrifuge feed pump\": 4340,\n      \"Harvest biomass conveyor belt\": 12500,\n      \"Harvesting storage tank\": 17600,\n      \"Bead miller\": 60000,\n      \"Spray dryer\": 26400,\n      \"Supercritical CO2 extraction facility\": 85000,\n      \"Packaging line\": 20000,\n      \"Laboratory equipment\": 80000\n    }\n  ],\n  \"capex_units\": [\"euros/ha\"],\n  \"plant_lifespans\": [10],\n  \"opex_breakdown\": [\n    {\n      \"KNO3\": 1890,\n      \"Na2HPO4\": 850,\n      \"NaHCO3\": 150,\n      \"MgSO4\": 30,\n      \"Micronutrients\": 180,\n      \"CO2 distribution (flue gases)\": 5000,\n      \"Water (including recycling)\": 12300,\n      \"Power mixing/circulation\": 8070,\n      \"Power flue gases supply\": 2830,\n      \"Power O2 removal\": 6110,\n      \"Power water pumping\": 170,\n      \"Power cooling\": 350,\n      \"Power disk-stack centrifugation\": 8250,\n      \"Power bead milling\": 14900,\n      \"Power spray drying\": 5720,\n      \"Power supercritical CO2 extraction\": 10960,\n      \"Workers\": 153000,\n      \"Supervisors\": 120000,\n      \"Marketing (salespersons)\": 45000,\n      \"Maintenance\": 20000,\n      \"Insurance\": 15000,\n      \"Power laboratory & Buildings\": 5000,\n      \"Other repairs\": 10000\n    },\n    {\n      \"KNO3\": 4710,\n      \"Na2HPO4\": 2110,\n      \"NaHCO3\": 400,\n      \"MgSO4\": 60,\n      \"Micronutrients\": 350,\n      \"CO2 distribution (flue gases)\": 5000,\n      \"Water (including recycling)\": 580,\n      \"Power mixing/circulation\": 1690,\n      \"Power flue gases supply\": 2350,\n      \"Power O2 removal\": 0,\n      \"Power water pumping\": 0,\n      \"Power cooling\": 35,\n      \"Power disk-stack centrifugation\": 2120,\n      \"Power bead milling\": 3440,\n      \"Power spray drying\": 1320,\n      \"Power supercritical CO2 extraction\": 2520,\n      \"Workers\": 337500,\n      \"Supervisors\": 180000,\n      \"Marketing (salespersons)\": 75000,\n      \"Maintenance\": 20000,\n      \"Insurance\": 15000,\n      \"Power laboratory & Buildings\": 5000,\n      \"Other repairs\": 10000\n    }\n  ],\n  \"opex_units\": [\"euros/year\"],\n  \"plant_lifespans\": [10]\n}\n```\n\nNote that some values are repeated in the `product_capacity` and `opex_breakdown",
+                "function_call": null
+            },
+            "finish_reason": "max_token"
+        }
+    ]
+}

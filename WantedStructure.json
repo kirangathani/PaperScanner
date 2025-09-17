@@ -1,0 +1,17 @@
+{
+    "country": "",
+    "currency": "",
+    "target_compounds": "",
+    "biomass_capacity": null,
+    "product_capacity": 0.0,
+    "facility_area": 0.0,
+    "plant_lifespan": 0,
+    "capex_units": "",
+    "capex_breakdown": {
+        "": 0.0
+    },
+    "opex_units": "",
+    "open_breakdown": {
+        "": 0.0
+    }
+}
